@@ -1,0 +1,40 @@
+.scheme-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;background:#edf2f5;border:1px solid #d8e2e8;border-radius:12px;margin:0 0 20px}
+.scheme-tabs button{border:0;background:transparent;border-radius:8px;min-height:48px;padding:8px 5px;color:#435965;font-size:.875rem;font-weight:700;line-height:1.4}
+.scheme-tabs button[aria-selected=true]{background:#fff;color:#164961;box-shadow:0 1px 4px #15242c16}
+.pension-intro,.pension-help,.pension-scope{font-size:.875rem;line-height:1.75;color:#526773}
+.pension-intro{margin:16px 0 12px}
+.pension-outcome{background:#edf6f6;border:1px solid #c4dddd;border-radius:14px;padding:20px 16px;margin:0 0 16px}
+.pension-eyebrow{font-size:.875rem;font-weight:700;color:#335a60}
+.pension-grade{color:#144b53;font-size:3rem;line-height:1.25;font-weight:750;letter-spacing:-.03em;margin:8px 0 10px}
+.pension-grade small{font-size:1.125rem;margin-left:5px;letter-spacing:0}
+.pension-grade.text-grade{font-size:1.4rem;line-height:1.45;letter-spacing:0}
+.pension-outcome>p{font-size:.875rem;line-height:1.75;margin:8px 0 0;color:#365760;overflow-wrap:anywhere}
+.pension-candidates{padding-top:8px;border-top:1px solid #c4dddd}
+.pension-benefits{margin:0 0 18px;font-size:.875rem}
+.pension-benefits>div{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid #dfe7eb}
+.pension-benefits dt{font-weight:500;color:#465d68;flex:1}
+.pension-benefits dd{margin:0;font-weight:700;color:#164961;text-align:right;max-width:58%;overflow-wrap:anywhere}
+.pension-healing{margin:18px 0}
+.pension-healing>select,.pension-gp-card>select{width:100%;font-size:1rem}
+.pension-help{margin:9px 0 0}
+.pension-gp-card h3{margin:0;font-size:1.125rem}
+.pension-gp-card .select-label{font-size:.9375rem;margin-bottom:8px}
+.pension-check{display:flex;align-items:flex-start;gap:10px;margin:18px 0 0;font-size:1rem;line-height:1.7}
+.pension-check input{margin-top:5px}
+.pension-breakdown{border-top:1px solid #dce5ea;padding:12px 0}
+.pension-breakdown summary{cursor:pointer;font-size:.9375rem;font-weight:600;color:#1d4d63}
+.pension-breakdown p{font-size:.875rem;margin:10px 0 0;line-height:1.8;overflow-wrap:anywhere}
+.pension-callout{background:#fff6e5;border-left:3px solid #d7a24b;border-radius:0 6px 6px 0;padding:10px 12px;font-size:.875rem;line-height:1.75}
+.pension-scope{border-top:1px solid #dce5ea;padding-top:13px;margin:7px 0 18px}
+.result-card [hidden],.pension-gp-card[hidden]{display:none!important}
+.result-actions{margin-top:16px}
+.pension-reference-list{margin-top:8px}
+.disclaimer-card{margin-top:28px;padding:25px 28px;border:1px solid #d7e2e8;border-radius:14px;background:#fff;scroll-margin-top:24px}
+.disclaimer-card h2{margin:0;font-size:1.25rem}
+.disclaimer-card p{font-size:1rem;line-height:1.85;color:#425b68;margin:12px 0}
+.disclaimer-card summary{font-size:1rem;font-weight:600;color:#1b4e65;cursor:pointer;padding:8px 0}
+.disclaimer-card h3{font-size:1rem;margin:20px 0 6px}
+.disclaimer-card .section-head{margin-bottom:8px}
+.scope-note a{display:inline-block;margin-top:5px}
+@media(max-width:520px){.disclaimer-card{padding:20px 17px}.disclaimer-card .section-head{align-items:flex-start}.disclaimer-card .reference-date{font-size:.8125rem}.footer{flex-wrap:wrap;gap:12px}}
+@media(max-width:520px){.scheme-tabs button{font-size:.9375rem}.pension-outcome{padding:18px}.pension-grade{font-size:2.75rem}.pension-help,.pension-scope,.pension-intro{font-size:.875rem}.pension-benefits>div{gap:16px}}

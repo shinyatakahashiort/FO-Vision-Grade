@@ -1,0 +1,24 @@
+.photo-training{margin:20px 0 4px;border:1px solid #d1dfe8;border-radius:12px;background:#f6f9fb;color:#24485f}
+.photo-training>summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:13px 16px;cursor:pointer;font-size:.96rem;font-weight:650;list-style:revert}
+.photo-training>summary::before{content:'＋';font-size:1.1rem;color:#587a91}
+.photo-training[open]>summary::before{content:'−'}
+.photo-training>summary>span{font-size:.75rem;font-weight:500;background:#e4edf3;border-radius:12px;padding:2px 9px;color:#526d80}
+.photo-training>summary:focus-visible{outline:3px solid #7ca9ca;outline-offset:3px;border-radius:10px}
+.photo-training-body{padding:0 16px 16px;border-top:1px solid #dce6ed}
+.photo-training-intro{font-size:.9rem;line-height:1.8;margin:14px 0}
+.photo-training-scope{border-left:3px solid #4580a4;padding:10px 13px;margin:14px 0;background:#eaf2f7;border-radius:0 7px 7px 0;font-size:.875rem;line-height:1.8}
+.photo-training-scope strong{font-weight:650}.photo-training-scope p{margin:5px 0 0;color:#586d7c;font-size:.8rem}
+.photo-training-id-label{display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-size:.875rem;font-weight:600;color:#34566c}
+#photo-tool .photo-training-id-label input{max-width:100%;width:420px;min-height:44px;box-sizing:border-box;font:inherit;font-size:.875rem;font-variant-numeric:tabular-nums;font-weight:400;padding:9px 10px;color:#24485f;border:1px solid #bfcfdc;border-radius:7px;background:#fff}
+#photo-tool .photo-training-id-label input[aria-invalid="true"]{border-color:#b8553a}
+.photo-training-help{font-size:.8rem;line-height:1.8;color:#586f80;margin:8px 0 12px}
+.photo-training-note{padding-top:12px;border-top:1px solid #dce5eb;margin:15px 0 0}
+.photo-training-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}
+.photo-training-actions:empty{display:none}
+.photo-training-actions a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;text-align:center}
+.photo-training-progress{display:block;width:100%;height:8px;accent-color:#2c709b;margin:12px 0}
+.photo-training-status{font-size:.875rem;line-height:1.8;color:#244f6b;margin:10px 0;overflow-wrap:anywhere}
+.photo-training-status:empty{display:none}
+.photo-training-error{font-size:.8125rem;line-height:1.7;color:#98462c;margin:6px 0}
+.photo-training [hidden]{display:none!important}
+@media(max-width:540px){.photo-training>summary{padding:12px}.photo-training-body{padding:0 12px 12px}.photo-training-actions .photo-button{flex:1 1 180px;min-height:46px}.photo-training-scope{padding:10px}.photo-training-id-label input{font-size:16px!important}}

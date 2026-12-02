@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15242c">
+  <meta name="description" content="エスターマン、ハンフリー10-2、GP、矯正視力から、身体障害者手帳と障害年金それぞれの視覚障害認定基準を確認する計算補助ツール。10-2の写真読取り・GP写真の作画、計算過程の確認、印刷・PDF保存に対応。">
+  <title>FO｜視覚障害 等級チェック</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./pension.css?v=19">
+  <link rel="stylesheet" href="./photo.css?v=20">
+  <link rel="stylesheet" href="./gp-photo.css?v=30">
+  <link rel="stylesheet" href="./gp-trace-editor.css?v=30">
+  <link rel="stylesheet" href="./gp-calculation.css?v=21">
+  <link rel="stylesheet" href="./photo-training.css?v=12">
+  <link rel="stylesheet" href="./report-print.css?v=19">
+</head>
+<body>
+  <header class="appbar">
+    <a class="brand" href="./" aria-label="FO 視覚障害 等級チェック ホーム"><span class="logo">FO<span>／</span></span><span class="brand-copy">VISION TOOLS<span>視覚障害 等級チェック</span></span></a>
+    <div class="header-actions"><span class="pill">身体障害者手帳・障害年金</span><button class="button button-quiet" id="open-guide">基準・使い方</button></div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <div><div class="eyebrow">VISUAL FIELD & ACUITY</div><h1>視野と視力の<span>等級を確認。</span></h1><p>同じ検査値で、身体障害者手帳と障害年金の基準をそれぞれ確認。</p></div>
+      <button class="button button-primary photo-launch" id="photo-main"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h4l2-3h4l2 3h4v13H4z"/><circle cx="12" cy="13" r="4"/></svg><span id="photo-main-label">右眼・左眼を続けて撮影</span></button>
+    </section>
+    <div class="workspace">
+      <div class="inputs-column">
+        <nav class="tabs" role="tablist" aria-label="検査の種類">
+          <button id="tab-auto" class="tab active" role="tab" aria-controls="panel-auto" aria-selected="true" data-tab="auto">エスターマン<span>＋10-2</span></button>
+          <button id="tab-gp" class="tab" role="tab" aria-controls="panel-gp" aria-selected="false" tabindex="-1" data-tab="gp">GP<span>ゴールドマン</span></button>
+          <button id="tab-acuity" class="tab" role="tab" aria-controls="panel-acuity" aria-selected="false" tabindex="-1" data-tab="acuity">矯正視力<span>左右眼</span></button>
+        </nav>
+
+        <section id="panel-auto" class="tab-panel" role="tabpanel" aria-labelledby="tab-auto">
+          <article class="card">
+            <div class="section-head"><div><span class="section-kicker">両眼開放・120点</span><h2>エスターマン</h2></div></div>
+            <div class="segmented" role="group" aria-label="エスターマンの入力方法"><button class="selected" data-est-mode="seen" aria-pressed="true">見えた点数</button><button data-est-mode="missed" aria-pressed="false">見えなかった点数</button></div>
+            <div class="est-input-row">
+              <div class="number-field large-number"><label for="est-count" id="est-label">見えた点数</label><div class="input-with-unit"><input id="est-count" type="number" inputmode="numeric" min="0" max="120" step="1" placeholder="—" autocomplete="off"><span>／120 点</span></div><span class="helper">整数で入力</span></div>
+              <div class="est-conversion"><span id="est-other-label">見えなかった点数</span><div><strong id="est-other">—</strong><span>点</span></div></div>
+            </div>
+            <div class="scoreline"><span>両眼開放視認点数</span><strong><span id="est-seen">—</span><small> / 120 点</small></strong></div>
+            <div class="score-track" aria-hidden="true"><div id="est-bar"></div><i style="left:58.333%"></i><i style="left:83.333%"></i></div>
+            <div class="score-ticks" aria-hidden="true"><span>0</span><span style="left:58.333%">70</span><span style="left:83.333%">100</span><span>120</span></div>
+            <p class="input-note">機器の％表示ではなく、120点中の視認点数を使います。</p>
+          </article>
+
+          <article class="card">
+            <div class="section-head"><div><span class="section-kicker">中心視野・各眼68点</span><h2>ハンフリー 10-2</h2></div><span class="small-tag">26 dB以上をカウント</span></div>
+            <p class="section-copy">各眼の絶対閾値で、26 dB以上の点数を入力します。</p>
+            <div class="photo-pair-launch"><button type="button" class="button button-primary" id="photo-both">右眼・左眼を続けて撮影</button><p>右眼を撮影すると、そのまま左眼の撮影へ進みます。両眼の写真と位置を確認したら、「両眼をまとめて解析」で読み取ります。確認・修正後に、両眼の点数をまとめて計算します。撮影済みの写真も選べます。</p></div>
+            <div class="eye-inputs">
+              <div class="eye-box"><label for="auto-right"><span class="eye-symbol">R</span>右眼</label><div class="input-with-unit"><input id="auto-right" type="number" min="0" max="68" step="1" inputmode="numeric" placeholder="—" autocomplete="off"><span>／68 点</span></div><button class="text-button" data-photo-eye="right">右眼の写真から読取る</button><span class="source-badge" id="right-source" hidden>写真から・確認済み</span></div>
+              <div class="eye-box"><label for="auto-left"><span class="eye-symbol">L</span>左眼</label><div class="input-with-unit"><input id="auto-left" type="number" min="0" max="68" step="1" inputmode="numeric" placeholder="—" autocomplete="off"><span>／68 点</span></div><button class="text-button" data-photo-eye="left">左眼の写真から読取る</button><span class="source-badge" id="left-source" hidden>写真から・確認済み</span></div>
+            </div>
+            <div class="formula-box"><span>両眼中心視野視認点数</span><div><strong id="auto-central">—</strong><small>点</small></div><p id="auto-formula">（多い方 × 3 ＋ 少ない方）÷ 4　→ 四捨五入</p></div>
+            <details class="inline-details"><summary>写真・数値を使うときの確認</summary><p>10-2の絶対閾値（dB）の数値図を使います。トータル偏差・パターン偏差・MD・VFIや、24-2 / 24-2C / 30-2の結果では代用できません。視標サイズⅢ、背景輝度31.5 asb、10,000 asbを0 dBとするスケールが認定基準です。</p><p>写真は読取り後に68点を確認・修正してから反映します。判読できない点を0 dBとして扱いません。</p></details>
+          </article>
+          <div id="auto-feedback" class="feedback" aria-live="polite"></div>
+        </section>
+
+        <section id="panel-gp" class="tab-panel" role="tabpanel" aria-labelledby="tab-gp" hidden>
+          <article class="card">
+            <div class="section-head"><div><span class="section-kicker">GOLDMANN PERIMETRY</span><h2>GPの視野角度</h2></div></div>
+            <div id="gp-photo-mount"></div>
+            <p class="source-badge" id="gp-photo-source" hidden></p>
+            <div class="segmented" role="group" aria-label="GPの入力方法"><button class="selected" data-gp-mode="directions" aria-pressed="true">8方向を入力</button><button data-gp-mode="totals" aria-pressed="false">総和を入力</button></div>
+            <p class="section-copy">暗点を除いた「視認できる区間の角度」を入力します。各方向は1°単位で四捨五入して合計します。手入力の小数は入力終了時に整数になります。「総和を入力」の値は入力どおり扱います。</p>
+            <div class="gp-section"><h3>Ⅰ／4 <span>周辺視野角度</span></h3><p class="helper">左右それぞれの総和が80°以下かを確認します。</p><div class="gp-eyes" id="gp-peripheral"></div></div>
+            <div class="gp-section"><h3>Ⅰ／2 <span>中心視野角度</span></h3><p class="helper">左右の総和から、両眼中心視野角度を計算します。</p><div class="gp-eyes" id="gp-central"></div></div>
+            <div class="formula-box"><span>両眼中心視野角度（等級判定用）</span><div><strong id="gp-weighted">—</strong><small>°</small></div><p id="gp-formula">（大きい方 × 3 ＋ 小さい方）÷ 4　→ 四捨五入</p></div>
+            <div id="gp-calculation"></div>
+            <div class="half-loss"><label for="gp-half-loss">両眼による視野が1/2以上欠損</label><select id="gp-half-loss"><option value="">未評価</option><option value="yes">はい</option><option value="no">いいえ</option></select><p class="helper">Ⅰ／4の左右視野を重ね合わせた所見を選択。8方向の総和から面積を推定する項目ではありません。</p></div>
+            <details class="inline-details"><summary>GPの角度・暗点の扱い</summary><p>方向は各眼の「上・内上・内・内下・下・外下・外・外上」です。視認できない区間を差し引き、角度を一律10°で打ち切らずに入力します。</p><p>Ⅰ／4では中心部の視野と連続しない周辺の島を除外します。中心10°以内に視野が存在しない眼は、Ⅰ／4では「総和80°以下」として、Ⅰ／2では総和0°として扱います。下のチェックはこの条件を確認した場合に使ってください。</p></details>
+          </article>
+          <div id="gp-feedback" class="feedback" aria-live="polite"></div>
+          <article class="card pension-gp-card">
+            <div class="section-head"><div><span class="section-kicker">障害年金で使う追加所見</span><h3>GPの年金用確認</h3></div></div>
+            <label class="select-label" for="pension-gp-five">求心性視野狭窄・輪状暗点の5°面積条件</label>
+            <select id="pension-gp-five" aria-describedby="pension-gp-five-help"><option value="">未確認</option><option value="yes">条件に該当する</option><option value="no">条件に該当しない</option></select>
+            <p id="pension-gp-five-help" class="pension-help">求心性視野狭窄または輪状暗点があり、Ⅰ／2で左右それぞれの視野面積が、中心5°以内の面積と同程度におさまる場合です。視野図の所見を選択してください。</p>
+            <label class="pension-check"><input type="checkbox" id="pension-gp-clinical">Ⅰ／4で測定不能など、Ⅴ／4も確認して総合認定する必要がある</label>
+            <p class="pension-help">この所見は年金の計算に使います。8方向の総和から5°の面積条件を推定しません。</p>
+          </article>
+        </section>
+
+        <section id="panel-acuity" class="tab-panel" role="tabpanel" aria-labelledby="tab-acuity" hidden>
+          <article class="card">
+            <div class="section-head"><div><span class="section-kicker">BEST-CORRECTED VISUAL ACUITY</span><h2>矯正視力</h2></div></div>
+            <p class="section-copy">最良の矯正視力を左右それぞれ選択します。良い方の眼は自動で判別します。</p>
+            <div class="eye-inputs acuity-inputs"><div class="eye-box"><label for="acuity-right"><span class="eye-symbol">R</span>右眼</label><select id="acuity-right" aria-label="右眼の矯正視力"></select></div><div class="eye-box"><label for="acuity-left"><span class="eye-symbol">L</span>左眼</label><select id="acuity-left" aria-label="左眼の矯正視力"></select></div></div>
+            <div class="acuity-summary"><div><span>良い方の眼</span><strong id="acuity-better">—</strong></div><div><span>他方の眼</span><strong id="acuity-worse">—</strong></div></div>
+            <div class="callout"><span class="info-mark">i</span><p>手動弁以下と指数弁は分けて選択してください。0.04・0.08の境界で、該当する等級が変わります。</p></div>
+            <details class="inline-details"><summary>視力入力の補足</summary><p>光覚なし（NLP）、光覚弁（LP）、手動弁（HM）、指数弁（CF）を個別に選べます。CFは参照基準に従い0.01相当として計算し、手動弁以下の特例には含めません。</p><p>手帳の判定では0.15を原値で記録し、厚生労働省のQ＆Aに従って0.1として扱います。年金の判定では入力値0.15をそのまま基準と照合します。手帳専用の換算を年金へ適用しません。</p><p>その他の選択肢にない値、P付き視力、矯正レンズ装用困難、複視で片眼遮閉を要する場合などは、医師・申請先の運用に照らして確認してください。年金では裸眼視力を採用する例外や、複視を「その他の障害」として扱う規定があり、この画面では自動判定しません。</p></details>
+          </article>
+          <div id="acuity-feedback" class="feedback" aria-live="polite"></div>
+          <article class="card compact-card"><h3>制度ごとに、視力と視野を合わせて確認</h3><p>手帳は各等級の指数を合計します。年金は日本年金機構の併合判定参考表・併合認定表を使います。</p><div class="example-inline">手帳：視力3級 <span>指数7</span> ＋ 視野4級 <span>指数4</span> ＝ <strong>参考2級</strong></div></article>
+        </section>
+      </div>
+
+      <aside class="results-column">
+        <section class="result-card" aria-labelledby="result-title">
+          <div class="result-head"><h2 id="result-title">計算結果</h2><span class="small-tag">参考</span></div>
+          <nav class="scheme-tabs" role="tablist" aria-label="確認する制度"><button type="button" id="scheme-handbook" role="tab" aria-selected="true" aria-controls="handbook-results" data-scheme="handbook">身体障害者手帳</button><button type="button" id="scheme-pension" role="tab" aria-selected="false" aria-controls="pension-results" tabindex="-1" data-scheme="pension">障害年金</button></nav>
+          <label class="select-label" for="field-method">判定に使う視野検査</label><select id="field-method"><option value="auto">エスターマン＋10-2</option><option value="gp">GP（ゴールドマン）</option></select>
+          <div id="handbook-results" role="tabpanel" aria-labelledby="scheme-handbook">
+          <div class="individual-results"><div><span>視野障害</span><strong id="field-result">未入力</strong></div><div><span>視力障害</span><strong id="acuity-result">未入力</strong></div></div>
+          <div class="combined-result" aria-live="polite" aria-atomic="true"><span>重複を考慮した参考等級</span><div class="grade" id="combined-grade">—</div><p id="combined-reason">視野・矯正視力を入力すると<br>参考等級を表示します。</p><div class="index-calculation" id="combined-index" hidden></div></div>
+          <p id="field-reason" class="result-explanation">まずは検査値を入力してください。</p>
+          </div>
+          <div id="pension-results" role="tabpanel" aria-labelledby="scheme-pension" hidden>
+            <p class="pension-intro">上の検査値を年金の基準でも照合します。視力・視野の併合に対応しています。</p>
+            <div class="pension-outcome" aria-live="polite" aria-atomic="true"><span class="pension-eyebrow">障害年金の参考等級</span><div id="pension-grade" class="pension-grade">—</div><p id="pension-reason">視野と左右の矯正視力を入力してください。</p><p id="pension-candidates" class="pension-candidates" hidden></p></div>
+            <dl class="pension-benefits"><div><dt>障害基礎年金</dt><dd id="pension-basic">未入力</dd></div><div><dt>障害厚生年金</dt><dd id="pension-employee">未入力</dd></div><div id="pension-allowance-row" hidden><dt>障害手当金（一時金）</dt><dd id="pension-allowance">—</dd></div></dl>
+            <div class="pension-healing"><label class="select-label" for="pension-healing">治癒・症状固定の状態</label><select id="pension-healing" aria-describedby="pension-healing-help"><option value="unknown">未確認</option><option value="unhealed">治っていない（症状固定していない）</option><option value="healed">治った・症状固定した</option></select><p id="pension-healing-help" class="pension-help">障害手当金相当の状態でも、治っていない場合は3級となる規定があります。症状固定を含む医学的な判断に基づいて選択してください。</p></div>
+            <p id="pension-gp-prompt" class="pension-callout" hidden>GPの「年金用確認」も入力してください。</p>
+            <details class="pension-breakdown"><summary>視力・視野と併合の根拠</summary><p id="pension-acuity-detail"></p><p id="pension-field-detail"></p><p id="pension-combination-detail"></p></details>
+            <p class="pension-scope">眼の障害程度の参考判定です。初診日・加入制度・保険料納付・認定日の要件、他の障害や前発障害は計算対象外です。受給可否と金額は年金事務所等で確認してください。</p>
+          </div>
+          <div class="result-actions"><button class="button" id="copy-report">記録をコピー</button><button class="button" id="print-report">印刷</button></div>
+          <button class="text-button reset-button" id="reset-all">全入力をクリア</button>
+        </section>
+        <section class="support-card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="12" rx="2"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg><div><h3>画像と数値は端末内で処理</h3><p>読取り画像・検査値をサーバーへ送信しません。再読込みで入力は消去されます。</p></div></section>
+        <p class="scope-note">入力値を認定基準に照合する計算補助です。検査の信頼性、障害の永続性、個別の医学的な認定判断は医師と各制度の認定機関が行います。<a href="#disclaimer">免責事項を確認</a></p>
+      </aside>
+    </div>
+
+    <section class="reference-section" id="reference-section">
+      <div class="section-head"><div><span class="section-kicker">REFERENCE</span><h2>基準を確認する</h2></div><span class="reference-date">確認日 2026年11月27日</span></div>
+      <details id="criteria-details"><summary>手帳｜自動視野計・GPの等級早見表</summary><div class="table-scroll"><table class="criteria-table"><thead><tr><th>等級</th><th>エスターマン＋10-2</th><th>GP</th></tr></thead><tbody><tr><th>2級</th><td>視認点数 ≦70<br>かつ 両眼中心点数 ≦20</td><td>Ⅰ／4の総和が左右それぞれ ≦80°<br>かつ 両眼中心角度 ≦28°</td></tr><tr><th>3級</th><td>視認点数 ≦70<br>かつ 両眼中心点数 ≦40</td><td>Ⅰ／4の総和が左右それぞれ ≦80°<br>かつ 両眼中心角度 ≦56°</td></tr><tr><th>4級</th><td>視認点数 ≦70</td><td>Ⅰ／4の総和が左右それぞれ ≦80°</td></tr><tr><th>5級</th><td>視認点数 71〜100<br>または 両眼中心点数 ≦40</td><td>両眼による視野が1/2以上欠損<br>または 両眼中心角度 ≦56°</td></tr></tbody></table></div><p>上位の該当等級を採用します。視野単独の基準に1級・6級はありません。両眼の中心値は、大きい方を3倍して小さい方を加え、4で割った値を四捨五入します。</p></details>
+      <details><summary>手帳｜矯正視力の等級早見表</summary><div class="table-scroll"><table class="criteria-table"><thead><tr><th>等級</th><th>良い方の眼と他方の眼</th></tr></thead><tbody><tr><th>1級</th><td>良い方が0.01以下</td></tr><tr><th>2級</th><td>良い方が0.02〜0.03、または良い方0.04・他方が手動弁以下</td></tr><tr><th>3級</th><td>良い方が0.04〜0.07（2級の特例を除く）、または良い方0.08・他方が手動弁以下</td></tr><tr><th>4級</th><td>良い方が0.08〜0.1（3級の特例を除く）</td></tr><tr><th>5級</th><td>良い方0.2、かつ他方0.02以下</td></tr><tr><th>6級</th><td>良い方が0.3〜0.6、かつ他方0.02以下</td></tr></tbody></table></div></details>
+      <details id="pension-criteria-details"><summary>年金｜視力・視野の基準と併合</summary><p>2022年1月1日改正後の基準です。障害基礎年金は1・2級、障害厚生年金は1〜3級が対象です。下表の各項目は、視力または視野を単独で評価した条件です。</p><div class="table-scroll"><table class="criteria-table"><thead><tr><th>年金等級</th><th>矯正視力</th><th>エスターマン＋10-2</th><th>GP</th></tr></thead><tbody><tr><th>1級</th><td>良い方 ≦0.03<br>または良い方0.04・他方が手動弁以下</td><td>視認点数 ≦70<br>かつ両眼中心点数 ≦20</td><td>Ⅰ／4が左右それぞれ ≦80°<br>かつ両眼中心角度 ≦28°</td></tr><tr><th>2級</th><td>良い方 ≦0.07<br>または良い方0.08・他方が手動弁以下</td><td>視認点数 ≦70<br>かつ両眼中心点数 ≦40</td><td>Ⅰ／4が左右それぞれ ≦80°<br>かつ両眼中心角度 ≦56°<br>または所定の5°面積条件</td></tr><tr><th>3級</th><td>良い方 ≦0.1</td><td>視認点数 ≦70</td><td>Ⅰ／4が左右それぞれ ≦80°</td></tr><tr><th>手当金相当の状態</th><td>良い方 ≦0.6<br>または一眼 ≦0.1</td><td>視認点数 ≦100<br>または両眼中心点数 ≦40</td><td>両眼視野の1/2以上欠損<br>または両眼中心角度 ≦56°</td></tr></tbody></table></div><p>上位の条件を先に評価します。手当金相当の状態でも、傷病が治っていない場合は3級の規定があります。治癒・症状固定した場合の障害手当金は一時金で、初診から5年以内の治癒などの受給要件を別途確認します。</p><p>視力と視野の併存は、年金の併合判定参考表の番号を求め、併合認定表を使って計算します。同じ3級でも状態により番号が異なります。例：視力0.1／0.02の5号と通常視野2級の2号の併合は1号（1級）、視力0.1／0.1の6号と同じ視野2号の併合は2号（2級）です。</p><p>GPの5°面積条件だけによる2級は、認定要領の包括条項と併合判定参考表4号7を対応させて扱います。数値条件でも通常の2級に該当するときは2号を採用します。Ⅴ／4を含む総合認定、前発障害の差引、眼の運動・眼瞼等の「その他の障害」は、この数値計算では確定しません。</p></details>
+      <details><summary>10-2の写真からの入力方法</summary><ol><li>「右眼・左眼を続けて撮影」で、右眼、左眼の順に10-2の絶対閾値（dB）の数値図を撮影します。片眼だけの場合は各眼の「写真から読取る」から選択できます。「ガイド付き撮影」では中央の軸を十字に合わせ、上下左右の10°目盛りを枠内に入れて撮影できます。</li><li>写真を選ぶと、4つの目盛りと数字の間隔を自動で推定します。青い枠が絶対閾値図に合っているか確認してください。目盛りの種類・検査名・左右眼は自動判別しません。位置が違う場合は微調整か手動指定ができます。</li><li>2種類のOCRを照合します。不確かな点は二値化を調整して再読取りし、小さい文字は読み取り方も変えて追加で確認します。画面撮影では、候補が足りない点の数字部分を切り出し、拡大して追加で読み取ります。「25」「26」などの境界付近や「23」「29」で迷う点は、数字全体と一の位をそれぞれ読み直します。両方式の再読取りと画像判定が一致した場合に、26 dB未満・以上を自動で振り分けます。「13」と読んだ一部の点も、数字全体と一の位が揃って「18」と確認できた場合に数値を修正します。&lt;0は0として扱います。修正するときは、元画像を見ながら、横に並んだ「26 dB未満」「26 dB以上」のどちらかを押すと、判定を保存して次の未確認点へ自動で進みます。「20 dB以上・要確認」で境界付近と不確かな点を確認し、全68点を原画像と照合してから反映します。集計基準は26 dB以上です。</li><li>「右眼・左眼を続けて撮影」では、左右それぞれを撮影または写真選択し、位置を確認してから「両眼をまとめて解析」を押します。両眼を確認・修正してから点数をまとめて反映し、計算します。</li></ol><p>写真による実臨床での読取り精度は未検証です。候補値は目視確認を前提とし、実際の検査を省略する機能ではありません。</p></details>
+      <details><summary>出典・適用範囲</summary><p>手帳は厚生労働省、年金は日本年金機構の現行基準を用い、それぞれ計算します。労災の等級は対象外です。GPと自動視野計の結果は混在させず、選択した方法だけで視野等級を計算します。</p><ul class="source-links"><li><a href="https://www.mhlw.go.jp/content/0000172197.pdf" target="_blank" rel="noopener noreferrer">厚生労働省｜身体障害者障害程度等級表</a></li><li><a href="https://www.mhlw.go.jp/content/000615256.pdf" target="_blank" rel="noopener noreferrer">厚生労働省｜身体障害認定基準（視覚障害・重複障害）</a></li><li><a href="https://www.mhlw.go.jp/file/06-Seisakujouhou-12200000-Shakaiengokyokushougaihokenfukushibu/youryou_all.pdf" target="_blank" rel="noopener noreferrer">厚生労働省｜身体障害認定要領</a></li><li><a href="https://www.pref.saitama.lg.jp/documents/228612/02shikaku.pdf" target="_blank" rel="noopener noreferrer">埼玉県｜令和7年度 視覚障害 認定基準・手引き</a></li><li><a href="https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/ninteikijun/20140604.files/3-1-1.pdf" target="_blank" rel="noopener noreferrer">日本年金機構｜眼の障害（2022年改正後）</a></li><li><a href="https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/ninteikijun/20140604.files/3-2-1.pdf" target="_blank" rel="noopener noreferrer">日本年金機構｜併合等認定基準・併合表</a></li><li><a href="https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/ninteikijun/20140604.files/2.pdf" target="_blank" rel="noopener noreferrer">日本年金機構｜障害認定の基本的事項（治癒・未治癒）</a></li><li><a href="https://www.nenkin.go.jp/service/jukyu/seido/shougainenkin/jukyu-yoken/20150401-02.html" target="_blank" rel="noopener noreferrer">日本年金機構｜障害厚生年金・障害手当金の受給要件</a></li><li><a href="https://www.zeiss.co.uk/content/dam/med-hcp/united-kingdom/downloads/dbb/perimetry/clinical-support/effective_perimetry.pdf" target="_blank" rel="noopener noreferrer">ZEISS｜Effective Perimetry（閾値と偏差の説明）</a></li></ul><p>自動視野計で信頼性のある測定が困難な場合はGPで評価します。10-2は適宜矯正レンズを使用し、両眼開放エスターマンテストは矯正眼鏡を装用せずに実施することが認定要領に記載されています。</p><p class="helper">OCRエンジン：Tesseract.js / Tesseract（Apache License 2.0）。<a href="./vendor/tesseract/README.txt" target="_blank" rel="noopener">同梱ライセンスの案内</a></p></details>
+      <details><summary>GPの写真から作画する方法</summary><ol><li>GPタブの「写真をなぞってGPを入力」で、右眼・左眼を指定して写真を選択または撮影します。中心と上下左右の30°が写った写真を使います。</li><li>「写真から作画を始める」を押します。水色の4点を写真の30°の目盛りに合わせ、中心も照合して「この30°で作画を始める」を押してください。目盛りの自動推定、1pxずつの調整、400%までの拡大を利用できます。</li><li>赤いⅠ／2から作画します。「点で囲む」で境界に順に点を置くか、「なぞる」で指やペンを動かし、「輪郭を閉じる」を押します。点と点は滑らかな曲線でつながります。「曲線／直線」と丸みを選び、「点を調整」で描いた点を動かして原図に合わせてください。「画像を動かす」では線を増やさず位置を変えられます。輪郭を閉じると確認欄へ自動で移動します。原図と照合し「赤線を確認して青線へ」を押してください。青線も閉じると確認欄へ移動します。</li><li>離れた領域は「領域を追加」で別々に囲みます。Ⅰ／4の領域が複数ある場合は、計算に使う中心部の視野を選びます。赤・青の視野がない場合は、それぞれ「視野なし」を明示してください。</li><li>暗点は1つずつ、外周を囲んで閉じてから、どの視標で見えないかを選びます。「Ⅰ／2では見えず、Ⅰ／4では見える」は赤から、「Ⅰ／4でも見えない」は赤・青の両方から差し引きます。「この暗点を確定」を押し、ほかにもあれば次の暗点を追加します。暗点がなければ「暗点なし」と確認してください。すべて終えたら角度計算へ進みます。</li><li>暗点などを差し引いた後、各方向を1°単位で四捨五入します。計算した角度・差引き・総和を原図と照合し、「すべて確認した」で8方向をまとめて確認できます。確認後は数値を反映するボタンへ移動します。1方向ずつ確認する方法と、最後の確認チェックも利用できます。線の修正は「作画へ戻って修正」を使います。両眼の写真があれば、右眼の確認後に左眼の作画へ進みます。</li></ol><p>作画の途中で画面を閉じても、このページを開いている間は写真と描いた線を保持します。ページを再読み込みすると消えるため、必要な確認済みデータは先にZIPへ保存してください。</p><p>自動読取りは「補助機能：自動読取りを使う」から必要なときに実行できます。通常の作画と角度計算では、赤・青の線や暗点の自動予測は行いません。写真の処理と作画は端末内で行います。</p></details>
+      <details><summary>GPのトレースを学習用に保存する</summary><p>トレースから計算した8方向を確認した後、「確認済みの作画データを保存」を開きます。保存する眼を選び、「保存する画像を確認する」で氏名・患者番号・日付などが写っていないか確認してください。図の中に残った情報は、白く隠してからZIPを作成できます。</p><p>ZIPには確認した赤・青・暗点の輪郭、暗点ごとの深さ、領域ごとの正解画像、30°の位置、8方向の角度を含めます。確認済みの手動トレースでは、2種類の深さごとの正解画像も保存します。自動候補へ選んだ深さは、手動で確認した輪郭とは分けて記録します。未確認の線や描きかけは保存できません。元の自動予測と人が修正した正解は分けて保存します。保存しただけでは学習やモデル更新は行われません。ZIPをこのツールを作成したチャットに添付し、学習・検証用データとして渡してください。</p><p>同じ人の左右眼・撮り直しは、写真を取り込む前に同じ匿名番号を選びます。画面を閉じてもGP写真とトレースは保持しますが、ページの再読み込み・写真の取り替え・全入力クリアでは消えるため、先にZIPを端末へ保存してください。</p></details>
+      <details><summary>OCRの学習用データを集める</summary><p>写真入力の確認画面で、元画像と全68点を照合した後に「学習用データを保存」を開いてください。「学習用ZIPを作成」で、確認済みの眼の数字部分と「26 dB未満／以上」の正解をまとめます。両眼の確認が済んでいれば136点を保存できます。</p><p>ZIPをダウンロードするか、対応端末の共有画面で保存先を選びます。写真入力画面を閉じる前に保存してください。同じ人の別眼・再検査・撮り直しには同じ学習用IDを使い、氏名や患者番号は入力しないでください。</p><p>保存しただけではOCRは学習しません。集めた画像と正解を使って別途学習・検証し、その結果を確認してからモデルを更新します。</p></details>
+    </section>
+    <section id="disclaimer" class="disclaimer-card" aria-labelledby="disclaimer-title">
+      <div class="section-head"><div><span class="section-kicker">ご利用にあたって</span><h2 id="disclaimer-title">免責事項</h2></div><span class="reference-date">2026年11月27日</span></div>
+      <p>本ツールと印刷・PDFは、入力した検査値を公的基準に照合するための参考資料です。診断、正式な障害認定、手帳の交付、年金・手当金の受給や金額を保証するものではありません。</p>
+      <details><summary>適用範囲と責任の扱いを確認する</summary>
+        <h3>検査と写真読取り結果の確認</h3><p>写真の読取りには誤りがあり得ます。左右眼・検査の種類・測定条件を原票と照合してください。10-2は全68点、GPは目盛りの位置・赤青各8方向の角度・暗点と島状視野を確認し、判読できない値を推測して確定しないでください。検査の信頼性、障害の永続性、特殊な所見の評価は医師が行います。印刷物やPDFは診断書・認定通知の代わりにはなりません。</p>
+        <h3>制度の適用範囲</h3><p>手帳と年金は別の基準で計算します。年金の初診日・加入制度・保険料納付・認定日・請求時期、他の障害や前発障害は自動判定の対象外です。障害手当金は一時金であり、年金とは支給要件が異なります。個別の認定・受給判断は各制度の認定機関に確認してください。</p>
+        <h3>情報の更新と利用上の限界</h3><p>確認日時点の公的資料に基づいていますが、基準改正、自治体等の運用、個別症例への適用、OCRやソフトウェアの不具合により、表示が実際の認定と異なる場合があります。正確性・完全性・継続的な利用可能性を保証するものではありません。申請前に出典の最新資料と原検査結果を確認してください。</p>
+        <h3>損害に関する責任</h3><p>運営者に軽過失がある場合、法令で認められる範囲に限り、利用または利用不能により生じた間接損害・特別損害・逸失利益の賠償責任を負いません。この制限は運営者の故意または重大な過失による損害には適用せず、法令上免除できない責任や利用者の権利を制限しません。</p>
+        <h3>保存・共有する情報の管理</h3><p>画像と検査値は端末内で処理します。利用者が保存・共有する画像、学習用データ、記録、PDFに含まれる情報は、所属施設のルールと関係法令に沿って管理してください。</p>
+      </details>
+    </section>
+    <footer class="footer"><span>FO <b>VISION TOOLS</b></span><a href="#disclaimer">免責事項</a><span>検査値を、確かな確認へ。</span></footer>
+  </main>
+  <dialog id="photo-dialog" aria-label="10-2の検査写真から入力"><div id="photo-tool"></div></dialog>
+  <dialog id="reset-dialog" class="small-dialog"><h2>入力をクリアしますか？</h2><p>視野・矯正視力・写真の入力をすべて消去します。</p><div class="dialog-actions"><button class="button" id="cancel-reset">戻る</button><button class="button button-primary" id="confirm-reset">クリアする</button></div></dialog>
+  <dialog id="report-dialog" class="small-dialog"><h2>計算記録</h2><p>下の記録を選択してコピーできます。</p><textarea id="report-text" readonly rows="16"></textarea><div class="dialog-actions"><button class="button" id="close-report">閉じる</button></div></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog id="print-dialog" aria-labelledby="print-title" aria-describedby="print-help">
+    <div class="print-dialog-header"><div><span class="section-kicker">計算記録</span><h2 id="print-title">印刷・PDF保存</h2></div><button type="button" class="button" id="close-print">閉じる</button></div>
+    <div class="print-dialog-controls">
+      <p id="print-help">計算記録を確認して、印刷またはPDF保存を選んでください。</p>
+      <div class="print-dialog-actions"><button type="button" class="button button-primary" id="report-pdf-share" hidden>PDFを保存・共有</button><button type="button" class="button" id="report-native-print">印刷する</button><a class="button" id="report-pdf-open" target="_blank" rel="noopener" hidden>PDFを開く</a><a class="button" id="report-pdf-download" download hidden>ダウンロード</a><button type="button" class="button" id="report-pdf-retry" hidden>PDFを再作成</button></div>
+      <p class="print-dialog-status" id="report-pdf-status" role="status" aria-live="polite"></p>
+      <p class="print-dialog-status" id="report-save-help" hidden></p>
+      <p class="print-dialog-status" id="report-print-status" role="status" aria-live="polite"></p>
+    </div>
+    <div class="print-preview-wrap"><div id="print-preview" tabindex="0" aria-label="印刷する計算記録"></div></div>
+  </dialog>
+  <section id="print-only"></section>
+  <script type="module" src="./app.js?v=31"></script>
+</body>
+</html>

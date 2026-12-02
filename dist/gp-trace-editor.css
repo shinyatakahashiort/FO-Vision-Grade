@@ -1,0 +1,97 @@
+/* Guided, manual-first GP tracing. Geometry stays in source-image coordinates. */
+.gpt-guide-mount{margin:14px 0 0;min-width:0}
+.gpt-guide,.gpt-guide-toolbar{color:#183c5a;box-sizing:border-box}
+.gpt-guide [hidden],.gpt-guide-toolbar [hidden]{display:none!important}
+.gpp-dialog .gpt-guide-toolbar-host{position:static;top:auto;z-index:auto;margin:0 0 8px;border:1px solid #c4d4df;border-radius:10px;background:#fff;box-shadow:none}
+.gpt-guide-toolbar{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;padding:10px}
+.gpt-layer-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.gpt-guide-toolbar .gpt-layer-tab{justify-content:flex-start;gap:8px;min-width:0;min-height:54px;padding:7px 10px;border-color:#cad6df;background:#fff;color:#496174;text-align:left}
+.gpt-tab-number{flex:none;display:grid;place-items:center;width:24px;height:24px;border:1px solid currentColor;border-radius:50%;font-size:.8125rem;font-weight:700}
+.gpt-tab-copy{display:grid;gap:2px;min-width:0}
+.gpt-tab-copy strong{font-size:.9375rem;line-height:1.3;white-space:nowrap}
+.gpt-tab-copy small{font-size:.75rem;line-height:1.35;font-weight:500;white-space:nowrap}
+.gpt-tab-copy .is-confirmed::before{content:'✓ ';font-weight:700}
+.gpt-guide-toolbar .gpt-tab-central{border-top:3px solid #c32949}
+.gpt-guide-toolbar .gpt-tab-peripheral{border-top:3px solid #235ed2}
+.gpt-guide-toolbar .gpt-tab-scotomas{border-top:3px solid #bb7a20}
+.gpt-guide-toolbar .gpt-layer-tab[aria-selected=true]{box-shadow:inset 0 0 0 1px currentColor}
+.gpt-guide-toolbar .gpt-tab-central[aria-selected=true]{color:#9e2540;background:#fff4f6}
+.gpt-guide-toolbar .gpt-tab-peripheral[aria-selected=true]{color:#2154ab;background:#f0f5ff}
+.gpt-guide-toolbar .gpt-tab-scotomas[aria-selected=true]{color:#845713;background:#fff7e6}
+.gpt-mode-buttons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.gpt-guide-toolbar .gpt-mode-button{min-width:0;min-height:44px;padding:7px 5px;font-size:.875rem;font-weight:600;color:#315570}
+.gpt-guide-toolbar .gpt-mode-button[aria-pressed=true]{background:#183f5c;color:#fff;border-color:#183f5c;box-shadow:inset 0 -3px 0 #83b9d9}
+.gpt-canvas-actions{display:grid;grid-template-columns:72px 88px minmax(0,1fr) 72px;gap:6px}
+.gpt-guide-toolbar .gpt-canvas-actions .gpp-button{min-width:0;min-height:44px;padding:7px 5px;font-size:.8125rem;white-space:nowrap}
+.gpt-guide-toolbar .gpt-close-contour{border-color:#4b809e;background:#edf5fb;color:#174d70}
+.gpt-guide-toolbar .gpt-visibility{background:#f5f8fa}
+.gpt-depth-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.gpt-guide-toolbar .gpt-depth-choice{min-width:0;min-height:48px;display:flex;flex-direction:row;flex-wrap:wrap;gap:3px 10px;padding:7px 8px;border-color:#d7bd90;color:#785117;background:#fffaf0}
+.gpt-depth-choice strong{font-size:.9375rem;line-height:1.4;white-space:nowrap}
+.gpt-depth-choice small{font-size:.75rem;line-height:1.4;font-weight:400;white-space:nowrap}
+.gpt-guide-toolbar .gpt-depth-choice[aria-pressed=true]{border-color:#91601b;background:#ffedc8;box-shadow:inset 0 0 0 1px #91601b}
+.gpt-depth-choice[aria-pressed=true] strong::before{content:'✓ '}
+/* A fixed hint box prevents the canvas moving while point counts change. */
+.gpp-dialog .gpt-canvas-hint,.gpt-guide-toolbar .gpt-canvas-hint{height:3em;min-height:3em;overflow:auto;box-sizing:content-box;margin:0;padding:1px 2px;font-size:.8125rem!important;line-height:1.5;color:#46637a}
+.gpt-guide-body{padding:18px;border:1px solid #c5d6e1;border-radius:11px;background:#fff}
+.gpt-guide-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gpp-dialog .gpt-guide-heading .gpt-current-label,.gpt-guide-heading .gpt-current-label{margin:0 0 3px;color:#557186;font-size:.75rem!important;line-height:1.5;font-weight:700;letter-spacing:.02em}
+.gpp-dialog .gpt-guide-heading h3,.gpt-guide-heading h3{margin:0;color:#183c5a;font-size:1.125rem;line-height:1.5}
+.gpt-progress{flex:none;padding:5px 9px;border-radius:20px;background:#edf4f8;color:#345f7b;font-size:.75rem;font-weight:600;white-space:nowrap}
+.gpp-dialog .gpt-layer-summary,.gpt-guide .gpt-layer-summary{margin:10px 0 15px;color:#4a657a;font-size:.875rem!important;line-height:1.7}
+.gpt-region-controls{display:flex;align-items:end;gap:8px;flex-wrap:wrap;margin:0 0 15px}
+.gpt-region-controls>label{flex:1 1 180px}
+.gpt-region-controls label,.gpt-main-region label{display:grid;gap:5px;color:#345a75;font-size:.8125rem;font-weight:600;min-width:0}
+.gpt-region-controls select,.gpt-main-region select{box-sizing:border-box;min-width:0;width:100%;min-height:44px;appearance:auto;border:1px solid #b7cbd9;border-radius:7px;background:#fff;color:#214c69;padding:9px 10px;font:inherit;font-size:.9375rem}
+.gpt-region-controls .gpp-button{min-height:44px;padding:9px 12px;font-size:.8125rem}
+.gpt-region-controls .gpt-delete-region{border-color:#d4c3c7;color:#80505c}
+.gpt-main-region{padding:12px;margin:0 0 14px;border:1px solid #c6d7ed;border-radius:8px;background:#f6f9ff}
+.gpp-dialog .gpt-main-region p,.gpt-guide .gpt-main-region p{margin:7px 0 0;color:#4b6688;font-size:.8125rem!important;line-height:1.6}
+.gpt-confirm-actions{display:grid;gap:8px}
+.gpt-guide .gpt-next-primary{width:100%;min-height:50px;background:#194d70;border-color:#194d70;color:#fff;font-size:1rem;padding:12px 15px;line-height:1.5}
+.gpt-guide .gpt-next-primary:hover:not(:disabled){background:#143f5c}
+.gpt-guide .gpt-absent-action{width:100%;min-height:46px;background:#fff;color:#496277;border-color:#bdcdd9;font-size:.875rem;padding:10px 12px}
+.gpt-absence-confirm{margin:12px 0 0;padding:13px;border:1px solid #d8b579;border-radius:8px;background:#fff9ed;color:#74511e}
+.gpp-dialog .gpt-absence-confirm p,.gpt-guide .gpt-absence-confirm p{margin:0 0 10px;font-size:.875rem!important;line-height:1.7}
+.gpt-absence-confirm>div{display:flex;gap:8px;flex-wrap:wrap}
+.gpt-absence-confirm .gpp-button{flex:1 1 140px;min-height:44px;font-size:.8125rem}
+.gpt-absence-confirm .gpt-confirm-removal{border-color:#b88839;color:#785019;background:#fff1d4}
+.gpp-dialog .gpt-guide-result,.gpt-guide .gpt-guide-result{margin:12px 0 0;color:#365e79;font-size:.875rem!important;line-height:1.7}
+.gpt-guide-result:empty{display:none}
+.gpt-guide .gpt-guide-result.gpt-error{padding:10px 12px;border:1px solid #d9b09f;border-radius:7px;background:#fff5ef;color:#8e482e}
+.gpt-guide-details{margin:15px 0 0;border-top:1px solid #d9e3eb}
+.gpt-guide-details>summary{display:list-item;min-height:44px;box-sizing:border-box;padding:12px 0 7px;cursor:pointer;color:#547188;font-size:.8125rem;font-weight:600}
+.gpp-dialog .gpt-guide-details p,.gpt-guide .gpt-guide-details p{font-size:.8125rem!important;line-height:1.7;color:#536f83;margin:9px 0}
+.gpt-central10{display:flex;align-items:flex-start;gap:9px;padding:9px 0;font-size:.875rem;line-height:1.7;color:#385d77;cursor:pointer}
+.gpt-central10 input{appearance:auto;flex:none;min-width:20px;min-height:20px;width:20px;height:20px;margin:3px 0 0;padding:0;accent-color:#215b81}
+.gpt-guide .gpt-auto-help{min-height:44px;margin-top:2px;color:#5b7082;font-size:.8125rem;border-color:#d2dce5;background:#f9fbfc}
+.gpt-guide .gpp-button:disabled,.gpt-guide-toolbar .gpp-button:disabled{opacity:.55;cursor:not-allowed}
+.gpt-guide select:focus-visible,.gpt-guide input:focus-visible,.gpt-guide summary:focus-visible,.gpt-guide .gpp-button:focus-visible,.gpt-guide-toolbar .gpp-button:focus-visible{outline:3px solid #3d89b2;outline-offset:3px}
+.gpt-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(min-width:860px){.gpt-guide-toolbar{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.gpt-layer-tabs,.gpt-depth-choices,.gpt-canvas-hint{grid-column:1/-1}.gpt-canvas-actions{grid-template-columns:58px 72px minmax(0,1fr) 60px}.gpt-guide-toolbar .gpt-canvas-hint{height:1.5em;min-height:1.5em}}
+@media(max-width:600px){.gpp-dialog .gpt-guide-toolbar-host{position:static;top:auto;margin-bottom:7px}.gpt-guide-toolbar{padding:7px;gap:6px}.gpt-layer-tabs{gap:5px}.gpt-guide-toolbar .gpt-layer-tab{gap:5px;padding:7px 5px;min-height:54px}.gpt-tab-number{width:20px;height:20px;font-size:.75rem}.gpt-tab-copy strong{font-size:.875rem}.gpt-tab-copy small{font-size:.6875rem}.gpt-mode-buttons{gap:4px}.gpt-guide-toolbar .gpt-mode-button{font-size:.75rem;padding:5px 3px;white-space:normal;line-height:1.4}.gpt-canvas-actions{grid-template-columns:48px 62px minmax(0,1fr) 57px;gap:4px}.gpt-guide-toolbar .gpt-canvas-actions .gpp-button{font-size:.75rem;padding:6px 3px}.gpt-depth-choices{gap:5px}.gpt-guide-toolbar .gpt-depth-choice{flex-direction:column;gap:1px;padding:5px 6px;min-height:48px}.gpt-depth-choice strong{font-size:.875rem}.gpt-depth-choice small{font-size:.6875rem}.gpp-dialog .gpt-canvas-hint,.gpt-guide-toolbar .gpt-canvas-hint{height:4.5em;min-height:4.5em;font-size:.75rem!important}.gpt-guide-body{padding:14px 12px}.gpt-guide-heading{align-items:flex-start;gap:8px}.gpp-dialog .gpt-guide-heading h3{font-size:1rem}.gpt-progress{font-size:.6875rem;padding:4px 6px}.gpt-region-controls{gap:7px}.gpt-region-controls>label{flex-basis:100%}.gpt-region-controls>.gpp-button{flex:1;min-height:44px;padding:8px 5px}.gpt-guide .gpt-next-primary{font-size:.9375rem;min-height:50px}.gpt-guide .gpt-absent-action{font-size:.8125rem}.gpt-guide-toolbar-host:not([hidden])+.gpp-stage{max-height:50dvh}}
+@media(prefers-reduced-motion:reduce){.gpt-guide *,.gpt-guide-toolbar *{scroll-behavior:auto!important}}
+/* Curved outlines keep their editable anchor points. */
+.gpt-curve-controls{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #e0e8ee;padding-top:7px;min-width:0}
+.gpt-curve-buttons{display:flex;gap:4px;flex:none}
+.gpt-guide-toolbar .gpt-curve-buttons .gpp-button{min-height:40px;min-width:58px;padding:7px 11px;font-size:.875rem}
+.gpt-guide-toolbar .gpt-curve-buttons .gpp-button[aria-pressed=true]{background:#183f5c;border-color:#183f5c;color:#fff}
+.gpt-curve-strength{display:flex;align-items:center;gap:7px;min-width:0;font-size:.875rem;color:#345a75;white-space:nowrap}
+.gpt-curve-strength select{box-sizing:border-box;min-width:82px;min-height:40px;padding:6px 23px 6px 9px;border:1px solid #b7cbd9;border-radius:7px;background-color:#fff;color:#214c69;font:inherit}
+.gpt-dark-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 13px;font-size:.875rem;text-align:center}
+.gpt-dark-steps span{padding:9px 4px;border:1px solid #d4dce2;border-radius:7px;color:#597080;background:#f7f9fb}
+.gpt-dark-steps .is-current{background:#fff0d5;border-color:#b77d28;color:#754b0f;font-weight:700}
+.gpt-dark-decision{padding:15px;margin:0 0 18px;border:2px solid #c79b54;border-radius:10px;background:#fffaf1;scroll-margin-top:16px}
+.gpt-dark-decision h4{margin:0 0 8px;font-size:1rem;line-height:1.6;color:#684719}
+.gpp-dialog .gpt-dark-explanation{margin:0 0 12px;font-size:.875rem!important;line-height:1.7;color:#6b5b43}
+.gpt-dark-decision .gpt-depth-choices{display:grid;grid-template-columns:1fr;gap:9px}
+.gpt-dark-decision .gpt-depth-choice{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;padding:13px 15px;min-height:78px;border:1px solid #cfbc9c;background:#fff;color:#66491e;text-align:left;white-space:normal}
+.gpt-dark-decision .gpt-depth-choice strong{font-size:.9375rem;line-height:1.6;white-space:normal}
+.gpt-dark-decision .gpt-depth-choice small{font-size:.875rem;line-height:1.6;white-space:normal}
+.gpt-dark-decision .gpt-depth-choice[aria-pressed=true]{border-color:#91601b;background:#ffedc8;box-shadow:inset 0 0 0 1px #91601b}
+.gpp-dialog .gpt-dark-selection{margin:12px 0;font-size:.875rem!important;line-height:1.7;color:#665333}
+.gpt-dark-decision .gpt-dark-confirm{width:100%;min-height:50px;margin:0 0 8px;background:#83561e;border-color:#83561e;color:#fff;font-size:1rem;font-weight:700}
+.gpt-dark-decision .gpt-dark-revise{width:100%;min-height:44px;background:#fff;border-color:#cfbc9c;color:#6c5637;font-size:.875rem}
+@media(max-width:600px){.gpt-curve-controls{gap:8px;padding-top:6px}.gpt-guide-toolbar .gpt-curve-buttons .gpp-button{min-width:52px;padding:6px 9px}.gpt-dark-decision{padding:12px}.gpt-dark-steps{gap:4px;font-size:.8125rem}.gpt-dark-steps span{padding:8px 3px}.gpt-dark-decision .gpt-depth-choice{padding:11px 12px}.gpt-dark-decision .gpt-depth-choice strong{font-size:.875rem}}
+.gpp-dialog .gpt-dark-complete{padding:12px 14px;margin:0 0 14px;border:1px solid #96bcac;border-radius:8px;background:#eff8f3;color:#285d45;font-size:.9375rem!important;line-height:1.7;scroll-margin-top:16px}
+.gpp-dialog .gpt-finish-status{margin:0;padding:12px 14px;border:1px solid #c4d6e3;border-radius:8px;background:#f1f7fb;color:#2c536e;font-size:.9375rem!important;line-height:1.7}

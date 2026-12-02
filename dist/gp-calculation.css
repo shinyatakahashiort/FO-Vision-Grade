@@ -1,0 +1,23 @@
+.gp-calculation{margin-top:24px;border:1px solid #d6e3e9;border-radius:12px;background:#f7fafb;padding:20px;color:var(--ink,#15242c)}
+.gp-calculation__title{margin:0;font-size:1.05rem}
+.gp-calculation__intro{margin:7px 0 18px;color:var(--muted,#5b6c75);font-size:1rem;line-height:1.8}
+.gp-calculation dl{margin:0}
+.gp-calculation dt{font-size:.875rem;font-weight:650;line-height:1.7;color:#395966}
+.gp-calculation dd{margin:5px 0 0;font-size:1rem;line-height:1.8;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.gp-calculation__inputs{display:grid;gap:13px}
+.gp-calculation__inputs>.gp-calculation__row{padding-bottom:12px;border-bottom:1px solid #dce7ec}
+.gp-calculation__row--error dd{color:var(--danger,#ad3d39)}
+.gp-calculation__formula{padding:15px 0 17px}
+.gp-calculation__formula dd{font-weight:600;color:#254e64}
+.gp-calculation__metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gp-calculation__metrics>.gp-calculation__row{padding:13px 12px;background:white;border:1px solid #d8e3e8;border-radius:9px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.gp-calculation__metrics dt{font-size:.875rem}
+.gp-calculation__metrics dd{font-size:1.75rem;font-weight:700;line-height:1.4;margin-top:9px;color:#254e64}
+.gp-calculation__metrics>.gp-calculation__row--reference{background:#eaf3f8;border-color:#bfd6e4}
+.gp-calculation__metrics>.gp-calculation__row--official{background:#edf6f2;border-color:#bbd8cd}
+.gp-calculation__row--official dt,.gp-calculation__row--official dd{color:#205749}
+.gp-calculation__notes{padding-top:15px}
+.gp-calculation__notes dt{font-size:.875rem}
+.gp-calculation__notes dd{font-size:.875rem;color:#526874;line-height:1.8}
+@media(max-width:600px){.gp-calculation{padding:17px 14px}.gp-calculation__metrics{grid-template-columns:1fr;gap:8px}.gp-calculation__metrics>.gp-calculation__row{flex-direction:row;align-items:center;gap:18px;padding:12px 14px}.gp-calculation__metrics dt{font-size:.875rem;max-width:65%}.gp-calculation__metrics dd{font-size:1.5rem;margin:0;text-align:right}.gp-calculation__inputs dd{font-size:1rem}}
+@media print{.gp-calculation{background:white;border-color:#aaa;box-shadow:none;break-inside:avoid}.gp-calculation__row{break-inside:avoid}.gp-calculation__metrics>.gp-calculation__row{background:white!important;border-color:#aaa}.gp-calculation dt,.gp-calculation dd{color:#000!important}}

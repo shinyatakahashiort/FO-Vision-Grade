@@ -1,0 +1,84 @@
+#print-dialog{width:880px;max-height:92dvh;background:#f3f6f8;overflow:hidden}
+#print-dialog[open]{display:flex;flex-direction:column}
+.print-dialog-header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 24px 14px;background:#fff}
+.print-dialog-header h2{font-size:1.25rem;margin:0}
+.print-dialog-header .section-kicker{font-size:.875rem}
+.print-dialog-controls{padding:0 24px 16px;background:#fff;border-bottom:1px solid var(--line)}
+.print-dialog-controls>p{font-size:1rem;line-height:1.7;margin:0 0 12px;color:var(--muted)}
+.print-dialog-actions{display:flex;gap:10px;flex-wrap:wrap}
+.print-dialog-actions .button{justify-content:center;white-space:nowrap}
+#print-dialog .button{font-size:1rem}
+.print-dialog-status{font-size:.875rem!important;line-height:1.6!important;margin:10px 0 0!important}
+.print-dialog-status:empty{display:none}
+.print-preview-wrap{padding:22px;overflow:auto;min-height:0;overscroll-behavior:contain}
+#print-preview{margin:0;padding:0;font:1rem/1.7 "Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;white-space:normal;overflow-wrap:anywhere;color:#162d3a}
+#print-dialog [hidden]{display:none!important}
+.vision-report{color:#162d3a;font:inherit;letter-spacing:normal}
+.report-sheet{background:#fff;border:1px solid #d8e2e7;box-shadow:0 3px 12px #102c3d08;padding:30px 32px;margin:0 0 24px}
+.report-sheet:last-child{margin-bottom:0}
+.report-heading{padding-bottom:17px;margin-bottom:20px;border-bottom:2px solid #162d3a}
+.report-eyebrow{font-size:.73rem;font-weight:700;letter-spacing:.08em;color:#536773;margin:0 0 8px}
+.report-heading h2{font-size:1.55rem;line-height:1.45;margin:0 0 5px;font-weight:750}
+.report-subtitle{margin:0 0 12px;color:#536773;font-size:.875rem}
+.report-meta{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.8rem;color:#536773}
+.report-meta span{display:block}
+.report-theme-handbook{--report-accent:#17645c;--report-tint:#edf7f3}
+.report-theme-pension{--report-accent:#275d95;--report-tint:#eef4fb}
+.report-system-title{border-left:4px solid var(--report-accent);padding-left:11px;color:var(--report-accent);font-size:1.1rem;line-height:1.5;margin:23px 0 12px;font-weight:750}
+.report-grade-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.report-grade-card{min-width:0;border:1px solid #d8e2e7;border-top:4px solid var(--report-accent);padding:15px 14px 18px;border-radius:7px;min-height:115px;background:#fff}
+.report-grade-card h4{font-size:.9rem;line-height:1.5;margin:0 0 10px;color:#536773;font-weight:700}
+.report-grade-value{font-size:2rem;line-height:1.45;font-weight:750;letter-spacing:0;margin:0;overflow-wrap:anywhere;white-space:pre-wrap;text-wrap:balance}
+.report-grade-value.report-grade-medium{font-size:1.4rem}
+.report-grade-value.report-grade-long{font-size:1.15rem;line-height:1.65}
+.report-grade-total{background:var(--report-tint)}
+.report-grade-total .report-grade-value{color:var(--report-accent)}
+.report-section-title{font-size:.9rem;font-weight:750;line-height:1.5;margin:0 0 8px}
+.report-table-section{margin:0 0 17px}
+.report-data-list{margin:0;font-size:.86rem}
+.report-data-row{display:grid;grid-template-columns:155px minmax(0,1fr);border-bottom:1px solid #d8e2e7;break-inside:avoid;page-break-inside:avoid}
+.report-data-row:nth-child(odd){background:#f5f8fa}
+.report-data-row dt{font-weight:650;font-size:.8rem;color:#536773;margin:0;padding:10px 12px;white-space:pre-wrap}
+.report-data-row dd{margin:0;padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.report-text-section{margin:18px 0}
+.report-text-section p{font-size:.85rem;line-height:1.8;margin:0 0 9px;white-space:pre-wrap;overflow-wrap:anywhere;orphans:3;widows:3}
+.report-sources p{font-size:.77rem;line-height:1.7}
+.report-sources a{color:#536773;text-decoration:none;overflow-wrap:anywhere}
+.report-sheet-footer{border-top:1px solid #d8e2e7;margin-top:24px;padding-top:10px;color:#536773;font-size:.7rem;line-height:1.6}
+.report-plain{margin:0;background:#fff;padding:28px;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+@media(max-width:650px){.report-sheet{padding:22px 20px}.report-data-row{grid-template-columns:135px minmax(0,1fr)}.report-grade-grid{gap:8px}.report-grade-card{padding:12px 10px 14px}.report-grade-value{font-size:1.65rem}.report-grade-value.report-grade-long{font-size:1rem}}
+@media(max-width:520px){#print-dialog{max-height:95dvh}.print-dialog-header{padding:18px 16px 12px;gap:10px}.print-dialog-controls{padding:0 16px 14px}.print-dialog-header h2{font-size:1.1rem}.print-dialog-header .button{padding:8px 11px}.print-dialog-actions .button{flex:1}.print-preview-wrap{padding:12px}#print-preview{font-size:.9375rem}.report-sheet{padding:20px 16px}.report-heading h2{font-size:1.25rem}.report-system-title{font-size:1.05rem}.report-grade-grid{grid-template-columns:1fr;gap:9px}.report-grade-card{display:grid;grid-template-columns:45px minmax(0,1fr);align-items:center;gap:10px;min-height:68px;padding:10px 14px;border-top-width:1px;border-left:4px solid var(--report-accent)}.report-grade-card h4{margin:0}.report-grade-value,.report-grade-value.report-grade-long{font-size:1.4rem;line-height:1.5}.report-data-row{grid-template-columns:1fr}.report-data-row dt{padding:9px 10px 2px}.report-data-row dd{padding:0 10px 10px}.report-meta{display:block}.report-meta span+span{margin-top:4px}}
+@media print{
+  @page{size:A4;margin:12.7mm}
+  dialog::backdrop{display:none!important}html,body{overflow:visible!important}
+  #print-only{padding:0!important;white-space:normal!important;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif!important;line-height:1.45!important}
+  #print-only pre{font-family:inherit!important;line-height:1.65!important;overflow-wrap:anywhere!important}
+  .vision-report{font-size:10.2pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .report-sheet{border:0;box-shadow:none;margin:0;padding:0;background:#fff}
+  .report-sheet+.report-sheet{break-before:page;page-break-before:always}
+  .report-heading{padding-bottom:5pt;margin-bottom:10pt;border-bottom-width:1.5pt}
+  .report-eyebrow{font-size:9pt;margin:0 0 3pt}
+  .report-heading h2{font-size:19pt;line-height:1.3;margin:0 0 3pt}
+  .report-subtitle{font-size:10.2pt;margin:0 0 3pt}
+  .report-meta{display:block;font-size:9pt;line-height:1.4}
+  .report-meta span+span{margin-top:0}
+  .report-system-title{font-size:13pt;line-height:1.45;margin:14pt 0 8pt;padding-left:8pt;border-left-width:3pt;break-after:avoid;page-break-after:avoid}
+  .report-grade-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10pt;margin:0 0 12pt;break-inside:avoid;page-break-inside:avoid}
+  .report-grade-card{display:block;min-height:94pt;padding:13pt 11pt 12pt;border:0.6pt solid #d8e2e7;border-top:3pt solid var(--report-accent);border-radius:3pt;box-sizing:border-box}
+  .report-grade-card h4{font-size:11pt;line-height:1.45;margin:0 0 10pt}
+  .report-grade-value{font-size:28pt;line-height:1.25}
+  .report-grade-value.report-grade-medium{font-size:19pt;line-height:1.37}
+  .report-grade-value.report-grade-long{font-size:16pt;line-height:1.45}
+  .report-table-section{margin:0 0 9pt}
+  .report-section-title{font-size:11pt;line-height:1.5;margin:0 0 5pt;break-after:avoid;page-break-after:avoid}
+  .report-data-list{font-size:10.2pt}
+  .report-data-row{display:grid;grid-template-columns:116pt minmax(0,1fr);border-bottom-width:.5pt}
+  .report-data-row dt{font-size:9.5pt;padding:6pt;line-height:1.5}
+  .report-data-row dd{font-size:10.2pt;padding:6pt;line-height:1.42}
+  .report-text-section{margin:12pt 0}
+  .report-text-section p{font-size:10.5pt;line-height:1.52;margin:0 0 6pt}
+  .report-sources p{font-size:8.5pt;line-height:1.52}
+  .report-sources p span:first-child{font-size:9.5pt;font-weight:700}
+  .report-sheet-footer{font-size:8pt;margin-top:16pt;padding-top:8pt}
+  .report-plain{padding:0}
+}
