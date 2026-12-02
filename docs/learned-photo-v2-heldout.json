@@ -1,0 +1,161 @@
+{
+  "evaluated_at_utc": "2026-11-26T08:33:43.567Z",
+  "evaluation": "One reserved paired case, excluded from fitting and candidate selection; locked candidate was chosen before this run. This case had previously been inspected with v1, so this is not blinded external clinical validation.",
+  "candidate_configuration": {
+    "modelVersion": "fo-10-2-binary-20261126-v2",
+    "C": 4,
+    "augmentation": {
+      "variants": 5,
+      "rotationDegrees": [
+        -1.5,
+        1.5
+      ],
+      "shiftPixelsX": [
+        -0.25,
+        0.25
+      ],
+      "sampleWeight": 0.2,
+      "location": "normalized features; training fold only"
+    },
+    "scoreCutoff": 0.99,
+    "preprocess_sha256": "f5b0c40f5a800865c7dd8d7475ee9bfefef247a773cf1f79c7a08b5c8cb3712d",
+    "quality_sha256": "46b4beecb00576a0a4d225d15d09a96161bfa0dea828aa9068db223f73c36d11",
+    "points": 1088,
+    "groups": 8,
+    "below": 619,
+    "above": 469
+  },
+  "hashes": {
+    "v1_weights": "1505b8589f822a09dcacfcacd749ba517c48bfe5d416620c6a64c1d63acab4f6",
+    "v2_weights": "87fae4f945596c14e2815f9ff7a89ac478102d4da4e437e59736a509dab6cba1",
+    "v2_runtime": "fc0b0d9e314123af0c838240265a70948ac527710eef61701dcf3e238e0bfa74",
+    "policy": "fea602e16cc9d141a4b3103908aacc3aee35732192974582759a54e5af3bd07d",
+    "release_runtime": "b8e95fe362a8caf1561b9d7664c4d4cab7eed07f92efbcc77db750109c16157d"
+  },
+  "summary": {
+    "points": 136,
+    "truthBelow": 77,
+    "truthAbove": 59,
+    "originalPending": 92,
+    "v1": {
+      "pending": 65,
+      "learned": 70,
+      "autoAccepted": 71,
+      "autoAcceptedErrors": 0,
+      "learnedErrors": 0,
+      "qualityAccepted": 135,
+      "imageErrorsSupported": 0,
+      "trustedImageErrors": 0
+    },
+    "v2": {
+      "pending": 37,
+      "learned": 98,
+      "autoAccepted": 99,
+      "autoAcceptedErrors": 0,
+      "learnedErrors": 0,
+      "qualityAccepted": 135,
+      "imageErrorsSupported": 0,
+      "trustedImageErrors": 0,
+      "pendingReasons": {
+        "score-abstention": 21,
+        "quality-abstention": 1,
+        "ocr-threshold-conflict": 14,
+        "image-ocr-disagreement": 1
+      }
+    },
+    "newlyReleased": 28,
+    "newlyPending": 0,
+    "newlyReleasedErrors": 0,
+    "boundary25or26": 24,
+    "boundary25or26PendingV2": 16
+  },
+  "eyes": {
+    "right": {
+      "points": 68,
+      "truthBelow": 44,
+      "truthAbove": 24,
+      "originalPending": 37,
+      "v1": {
+        "pending": 33,
+        "learned": 35,
+        "autoAccepted": 35,
+        "autoAcceptedErrors": 0,
+        "learnedErrors": 0,
+        "qualityAccepted": 67,
+        "imageErrorsSupported": 0,
+        "trustedImageErrors": 0
+      },
+      "v2": {
+        "pending": 18,
+        "learned": 50,
+        "autoAccepted": 50,
+        "autoAcceptedErrors": 0,
+        "learnedErrors": 0,
+        "qualityAccepted": 67,
+        "imageErrorsSupported": 0,
+        "trustedImageErrors": 0,
+        "pendingReasons": {
+          "score-abstention": 9,
+          "quality-abstention": 1,
+          "ocr-threshold-conflict": 7,
+          "image-ocr-disagreement": 1
+        }
+      },
+      "newlyReleased": 15,
+      "newlyPending": 0,
+      "newlyReleasedErrors": 0,
+      "boundary25or26": 11,
+      "boundary25or26PendingV2": 4
+    },
+    "left": {
+      "points": 68,
+      "truthBelow": 33,
+      "truthAbove": 35,
+      "originalPending": 55,
+      "v1": {
+        "pending": 32,
+        "learned": 35,
+        "autoAccepted": 36,
+        "autoAcceptedErrors": 0,
+        "learnedErrors": 0,
+        "qualityAccepted": 68,
+        "imageErrorsSupported": 0,
+        "trustedImageErrors": 0
+      },
+      "v2": {
+        "pending": 19,
+        "learned": 48,
+        "autoAccepted": 49,
+        "autoAcceptedErrors": 0,
+        "learnedErrors": 0,
+        "qualityAccepted": 68,
+        "imageErrorsSupported": 0,
+        "trustedImageErrors": 0,
+        "pendingReasons": {
+          "score-abstention": 12,
+          "ocr-threshold-conflict": 7
+        }
+      },
+      "newlyReleased": 13,
+      "newlyPending": 0,
+      "newlyReleasedErrors": 0,
+      "boundary25or26": 13,
+      "boundary25or26PendingV2": 12
+    }
+  },
+  "gates": {
+    "zeroNewWrongAutomatic": true,
+    "allNewlyReleasedCorrect": true,
+    "noHoldoutRefit": true
+  },
+  "knownOCRErrors": {
+    "count": 2,
+    "stillPending": 2,
+    "wrongAutomaticallyAccepted": 0
+  },
+  "unitTests": {
+    "passed": 217,
+    "failed": 0
+  },
+  "runtime_release_change": "Cache version query on weights import only; normalized runtime source hash matches evaluated runtime."
+}

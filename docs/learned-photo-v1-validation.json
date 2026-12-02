@@ -1,0 +1,174 @@
+{
+  "modelVersion": "fo-10-2-binary-20261126-v1",
+  "dataset": {
+    "points": 816,
+    "below": 517,
+    "above": 299,
+    "groups": 6,
+    "charts": 12
+  },
+  "selectedModel": "logistic-C1",
+  "evaluation": "development leave-one-group-out; model/score policy selection used these data; no independent external test",
+  "scoreIsCalibrated": false,
+  "qualityPolicy": {
+    "source": "raw240x144opaque screen crop",
+    "maxComponents": 2,
+    "minContrast": 70,
+    "minInnerEdgeClearance": 3
+  },
+  "developmentOOF": {
+    "qualityAccepted": 813,
+    "trusted": 604,
+    "allImageErrors": 0,
+    "trustedImageErrors": 0,
+    "baselinePending": 398,
+    "newPending": 228,
+    "released": 170,
+    "autoConfirmed": 573,
+    "autoConfirmErrors": 0,
+    "disagreements": 1,
+    "knownOCRErrors": 7,
+    "knownOCRErrorsStillPending": 7,
+    "folds": [
+      {
+        "group": 0,
+        "baselinePending": 27,
+        "newPending": 25,
+        "released": 2
+      },
+      {
+        "group": 1,
+        "baselinePending": 54,
+        "newPending": 37,
+        "released": 17
+      },
+      {
+        "group": 2,
+        "baselinePending": 20,
+        "newPending": 20,
+        "released": 0
+      },
+      {
+        "group": 3,
+        "baselinePending": 81,
+        "newPending": 44,
+        "released": 37
+      },
+      {
+        "group": 4,
+        "baselinePending": 81,
+        "newPending": 25,
+        "released": 56
+      },
+      {
+        "group": 5,
+        "baselinePending": 135,
+        "newPending": 77,
+        "released": 58
+      }
+    ]
+  },
+  "refitResubstitution": {
+    "qualityAccepted": 813,
+    "trusted": 655,
+    "allImageErrors": 0,
+    "trustedImageErrors": 0,
+    "baselinePending": 398,
+    "newPending": 189,
+    "released": 209,
+    "autoConfirmed": 621,
+    "autoConfirmErrors": 0,
+    "disagreements": 2,
+    "knownOCRErrors": 7,
+    "knownOCRErrorsStillPending": 7,
+    "folds": [
+      {
+        "group": 0,
+        "baselinePending": 27,
+        "newPending": 25,
+        "released": 2
+      },
+      {
+        "group": 1,
+        "baselinePending": 54,
+        "newPending": 35,
+        "released": 19
+      },
+      {
+        "group": 2,
+        "baselinePending": 20,
+        "newPending": 20,
+        "released": 0
+      },
+      {
+        "group": 3,
+        "baselinePending": 81,
+        "newPending": 35,
+        "released": 46
+      },
+      {
+        "group": 4,
+        "baselinePending": 81,
+        "newPending": 21,
+        "released": 60
+      },
+      {
+        "group": 5,
+        "baselinePending": 135,
+        "newPending": 53,
+        "released": 82
+      }
+    ]
+  },
+  "imageClassificationOOF": {
+    "confusion": [
+      [
+        517,
+        0
+      ],
+      [
+        0,
+        299
+      ]
+    ],
+    "folds": [
+      {
+        "group": 0,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 1,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 2,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 3,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 4,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 5,
+        "points": 136,
+        "errors": 0
+      }
+    ]
+  },
+  "libraries": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "Pillow": "13.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "fo-vision-grade",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": { "tesseract.js": "7.0.0" }
+}

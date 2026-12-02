@@ -1,0 +1,265 @@
+{
+  "note": "Development-only perturbations; each image is scored by the model trained without either eye of its group. Original saved OCR candidates reused; OCR was not rerun on transformed images. No reserved evaluation data used.",
+  "points": 1632,
+  "groups": 12,
+  "transforms": [
+    "rotate_m2",
+    "rotate_p2",
+    "blur_06",
+    "darker_85"
+  ],
+  "results": {
+    "C2-aug5": {
+      "rotate_m2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 279,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 260,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "blur_06": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 234,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "darker_85": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 244,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C4-aug5": {
+      "rotate_m2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 2,
+        "supportedImageErrors": 2,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 235,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 2,
+        "supportedImageErrors": 2,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 212,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "blur_06": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 206,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "darker_85": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 200,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C8-aug5": {
+      "rotate_m2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 1,
+        "supportedImageErrors": 1,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 198,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 2,
+        "supportedImageErrors": 2,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 184,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "blur_06": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 168,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "darker_85": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 164,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C2-aug9": {
+      "rotate_m2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 277,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 273,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "blur_06": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 243,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "darker_85": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 237,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C4-aug9": {
+      "rotate_m2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 1,
+        "supportedImageErrors": 1,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 237,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 1,
+        "supportedImageErrors": 1,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 222,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "blur_06": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 199,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "darker_85": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 202,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C8-aug9": {
+      "rotate_m2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 1,
+        "supportedImageErrors": 1,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 193,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 1,
+        "supportedImageErrors": 1,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 179,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "blur_06": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 164,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      },
+      "darker_85": {
+        "qualityAccepted": 1627,
+        "allImageErrors": 0,
+        "supportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "allNonpendingErrors": 0,
+        "pending": 162,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    }
+  }
+}

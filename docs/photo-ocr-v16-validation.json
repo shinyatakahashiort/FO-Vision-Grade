@@ -1,0 +1,99 @@
+{
+  "site_version": 16,
+  "change": "Additional OCR on supported unresolved noncompact screen-photo cells",
+  "model_version": "fo-10-2-binary-20261126-v3",
+  "model_retrained": false,
+  "recipe": "raw-roi-binary2x-v1",
+  "threshold_db": 26,
+  "new_method_votes": false,
+  "commit_rule": "Both fresh per-eye methods complete; retain all original candidates; unchanged learned policy",
+  "model_score_is_accuracy": false,
+  "validation": {
+    "development": {
+      "points": 408,
+      "eligible": 3,
+      "beforePending": 22,
+      "afterPending": 19,
+      "nonpendingErrors": 0,
+      "newlyPending": 0,
+      "released": 3,
+      "reads": 6,
+      "initMs": 2093,
+      "ocrMs": 217,
+      "totalMs": 2375
+    },
+    "reserved": {
+      "points": 136,
+      "eligible": 2,
+      "beforePending": 42,
+      "afterPending": 40,
+      "beforeNonpending": 94,
+      "afterNonpending": 96,
+      "beforeNonpendingErrors": 0,
+      "afterNonpendingErrors": 0,
+      "newlyPending": 0,
+      "released": 2,
+      "knownOCRErrors": 3,
+      "knownOCRErrorsStillPending": 3,
+      "reads": 4,
+      "initMs": 941,
+      "ocrMs": 98,
+      "totalMs": 1045
+    },
+    "historical_regression": {
+      "points": 680,
+      "eligible": 5,
+      "beforePending": 59,
+      "afterPending": 55,
+      "beforeNonpending": 621,
+      "afterNonpending": 625,
+      "beforeNonpendingErrors": 0,
+      "afterNonpendingErrors": 0,
+      "newlyPending": 0,
+      "released": 4,
+      "knownOCRErrors": 7,
+      "knownOCRErrorsStillPending": 7,
+      "reads": 10,
+      "initMs": 2573,
+      "ocrMs": 256,
+      "totalMs": 2844
+    }
+  },
+  "current_four_cases": {
+    "points": 544,
+    "before_pending": 64,
+    "after_pending": 59,
+    "before_nonpending": 480,
+    "after_nonpending": 485,
+    "newly_released": 5,
+    "newly_pending": 0,
+    "wrong_nonpending_decisions": 0
+  },
+  "limitations": [
+    "Development selected the retry strategy; reserved group was previously visually reviewed but not used for this recipe selection.",
+    "Historical groups were used to train model v3; this is regression evidence.",
+    "Original saved OCR candidates are retained; new subset OCR was actually rerun using bundled Tesseract.js assets.",
+    "Exported raw crops cannot reconstruct the original complete-photo descreen pipeline.",
+    "No iPhone hardware performance or independent clinical accuracy study."
+  ],
+  "hashes": {
+    "photo-ocr-digit-recovery.js": "ba9f99c2901872a6830d7b0f056b4dc5cd60992d31e0ed26531b8a065bcc0132",
+    "photo-learned-weights.js": "c0d473c1c023cffd6858a3fc70e7e96007bd19d90600851c82b2c37a9b64c3a7",
+    "photo-learned-classifier.js": "a5665104b0feceffe3bac2b04fe986440993211a68a27f615c931a1b2e5b7d79",
+    "photo-learned-policy.js": "fea602e16cc9d141a4b3103908aacc3aee35732192974582759a54e5af3bd07d",
+    "photo-ocr-consensus.js": "40ffdc20ff60ce809c49949a85f20452affdd5f62e75fa39f8ae7fc192b22e3e",
+    "photo-review-queue.js": "da15ba8bbaab68ceea96b482530f5f6e012662e36e58d6711d6863d6385947e4"
+  },
+  "locked_utc": "2026-11-26T11:36:15.936Z",
+  "development_pixel_parity": {
+    "quality_supported_compared": 407,
+    "identical": 407,
+    "quality_rejected": 1
+  },
+  "reserved_evaluation_runs_after_lock": 1,
+  "automated_tests": {
+    "command": "node --test tests/*.test.mjs",
+    "passed": 230,
+    "failed": 0
+  }
+}

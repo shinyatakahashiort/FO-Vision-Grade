@@ -1,0 +1,221 @@
+{
+  "modelVersion": "fo-10-2-binary-20261126-v2",
+  "dataset": {
+    "points": 1088,
+    "below": 619,
+    "above": 469,
+    "groups": 8,
+    "charts": 16
+  },
+  "selectedModel": "logistic-C4-aug",
+  "augmentation": {
+    "variants": 5,
+    "rotationDegrees": [
+      -1.5,
+      1.5
+    ],
+    "shiftPixelsX": [
+      -0.25,
+      0.25
+    ],
+    "sampleWeight": 0.2,
+    "location": "normalized features; training fold only"
+  },
+  "evaluation": "development leave-one-group-out; bounded model/augmentation selection used only these eight groups; reserved evaluation group was excluded; held-out result reported separately",
+  "scoreIsCalibrated": false,
+  "qualityPolicy": {
+    "source": "raw240x144opaque screen crop",
+    "maxComponents": 2,
+    "minContrast": 70,
+    "minInnerEdgeClearance": 3
+  },
+  "developmentOOF": {
+    "qualityAccepted": 1085,
+    "trusted": 982,
+    "allImageErrors": 0,
+    "trustedImageErrors": 0,
+    "baselinePending": 604,
+    "newPending": 173,
+    "released": 431,
+    "autoConfirmed": 907,
+    "autoConfirmErrors": 0,
+    "disagreements": 3,
+    "knownOCRErrors": 7,
+    "knownOCRErrorsStillPending": 7,
+    "folds": [
+      {
+        "group": 0,
+        "baselinePending": 27,
+        "newPending": 18,
+        "released": 9
+      },
+      {
+        "group": 1,
+        "baselinePending": 54,
+        "newPending": 21,
+        "released": 33
+      },
+      {
+        "group": 2,
+        "baselinePending": 20,
+        "newPending": 14,
+        "released": 6
+      },
+      {
+        "group": 3,
+        "baselinePending": 81,
+        "newPending": 19,
+        "released": 62
+      },
+      {
+        "group": 4,
+        "baselinePending": 81,
+        "newPending": 24,
+        "released": 57
+      },
+      {
+        "group": 5,
+        "baselinePending": 135,
+        "newPending": 25,
+        "released": 110
+      },
+      {
+        "group": 6,
+        "baselinePending": 95,
+        "newPending": 15,
+        "released": 80
+      },
+      {
+        "group": 7,
+        "baselinePending": 111,
+        "newPending": 37,
+        "released": 74
+      }
+    ]
+  },
+  "refitResubstitution": {
+    "qualityAccepted": 1085,
+    "trusted": 1031,
+    "allImageErrors": 0,
+    "trustedImageErrors": 0,
+    "baselinePending": 604,
+    "newPending": 136,
+    "released": 468,
+    "autoConfirmed": 948,
+    "autoConfirmErrors": 0,
+    "disagreements": 6,
+    "knownOCRErrors": 7,
+    "knownOCRErrorsStillPending": 7,
+    "folds": [
+      {
+        "group": 0,
+        "baselinePending": 27,
+        "newPending": 18,
+        "released": 9
+      },
+      {
+        "group": 1,
+        "baselinePending": 54,
+        "newPending": 18,
+        "released": 36
+      },
+      {
+        "group": 2,
+        "baselinePending": 20,
+        "newPending": 12,
+        "released": 8
+      },
+      {
+        "group": 3,
+        "baselinePending": 81,
+        "newPending": 15,
+        "released": 66
+      },
+      {
+        "group": 4,
+        "baselinePending": 81,
+        "newPending": 14,
+        "released": 67
+      },
+      {
+        "group": 5,
+        "baselinePending": 135,
+        "newPending": 21,
+        "released": 114
+      },
+      {
+        "group": 6,
+        "baselinePending": 95,
+        "newPending": 9,
+        "released": 86
+      },
+      {
+        "group": 7,
+        "baselinePending": 111,
+        "newPending": 29,
+        "released": 82
+      }
+    ]
+  },
+  "imageClassificationOOF": {
+    "confusion": [
+      [
+        619,
+        0
+      ],
+      [
+        0,
+        469
+      ]
+    ],
+    "folds": [
+      {
+        "group": 0,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 1,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 2,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 3,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 4,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 5,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 6,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 7,
+        "points": 136,
+        "errors": 0
+      }
+    ]
+  },
+  "libraries": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "Pillow": "13.0.0"
+  }
+}

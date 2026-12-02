@@ -1,0 +1,195 @@
+{
+  "note": "Synthetic perturbations of development groups only. Each source group excluded from model training. OCR candidates are original saved candidates, not rerun OCR. No independent external test.",
+  "transforms": [
+    "rotate_m2",
+    "rotate_p2",
+    "blur_06",
+    "darker_85"
+  ],
+  "results": {
+    "C1": {
+      "rotate_m2": {
+        "qualityAccepted": 1085,
+        "trusted": 813,
+        "allImageErrors": 1,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 284,
+        "released": 320,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1085,
+        "trusted": 750,
+        "allImageErrors": 1,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 366,
+        "released": 238,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "blur_06": {
+        "qualityAccepted": 1085,
+        "trusted": 843,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 270,
+        "released": 334,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "darker_85": {
+        "qualityAccepted": 1085,
+        "trusted": 840,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 278,
+        "released": 326,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      }
+    },
+    "C1-aug": {
+      "rotate_m2": {
+        "qualityAccepted": 1085,
+        "trusted": 815,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 284,
+        "released": 320,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1085,
+        "trusted": 802,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 320,
+        "released": 284,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "blur_06": {
+        "qualityAccepted": 1085,
+        "trusted": 867,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 248,
+        "released": 356,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "darker_85": {
+        "qualityAccepted": 1085,
+        "trusted": 879,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 243,
+        "released": 361,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      }
+    },
+    "C2-aug": {
+      "rotate_m2": {
+        "qualityAccepted": 1085,
+        "trusted": 880,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 238,
+        "released": 366,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1085,
+        "trusted": 898,
+        "allImageErrors": 1,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 248,
+        "released": 356,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "blur_06": {
+        "qualityAccepted": 1085,
+        "trusted": 932,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 207,
+        "released": 397,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "darker_85": {
+        "qualityAccepted": 1085,
+        "trusted": 936,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 207,
+        "released": 397,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      }
+    },
+    "C4-aug": {
+      "rotate_m2": {
+        "qualityAccepted": 1085,
+        "trusted": 922,
+        "allImageErrors": 2,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 204,
+        "released": 400,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "rotate_p2": {
+        "qualityAccepted": 1085,
+        "trusted": 942,
+        "allImageErrors": 1,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 210,
+        "released": 394,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "blur_06": {
+        "qualityAccepted": 1085,
+        "trusted": 970,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 179,
+        "released": 425,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      },
+      "darker_85": {
+        "qualityAccepted": 1085,
+        "trusted": 977,
+        "allImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 604,
+        "newPending": 175,
+        "released": 429,
+        "autoConfirmErrors": 0,
+        "knownOCRErrorsStillPending": 7
+      }
+    }
+  }
+}

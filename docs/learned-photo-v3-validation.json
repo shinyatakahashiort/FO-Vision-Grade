@@ -1,0 +1,307 @@
+{
+  "modelVersion": "fo-10-2-binary-20261126-v3",
+  "dataset": {
+    "points": 1632,
+    "below": 791,
+    "above": 841,
+    "groups": 12,
+    "charts": 24
+  },
+  "selectedModel": "logistic-C8-aug9",
+  "augmentation": {
+    "variants": 9,
+    "rotationDegrees": [
+      -1.5,
+      1.5
+    ],
+    "shiftPixelsX": [
+      -0.25,
+      0.25
+    ],
+    "shiftPixelsY": [
+      -0.25,
+      0.25
+    ],
+    "scaleFactors": [
+      0.97,
+      1.03
+    ],
+    "sampleWeight": 0.1111111111111111,
+    "scaleCenter": "(shape-1)/2; inverse output-to-input affine",
+    "interpolation": "bilinear constant0 prefilterFalse",
+    "location": "normalized features; training fold only"
+  },
+  "evaluation": "development leave-one-export-group-out; model and augmentation settings selected only with explicitly specified development groups; reserved evaluation excluded; prior inspection prevents claiming blinded external validation",
+  "scoreIsCalibrated": false,
+  "qualityPolicy": {
+    "source": "raw240x144opaque screen crop",
+    "maxComponents": 2,
+    "minContrast": 70,
+    "minInnerEdgeClearance": 3
+  },
+  "developmentOOF": {
+    "qualityAccepted": 1627,
+    "trusted": 1564,
+    "allImageErrors": 0,
+    "trustedImageErrors": 0,
+    "baselinePending": 1001,
+    "newPending": 166,
+    "released": 835,
+    "autoConfirmed": 1461,
+    "autoConfirmErrors": 0,
+    "disagreements": 8,
+    "knownOCRErrors": 9,
+    "knownOCRErrorsStillPending": 9,
+    "folds": [
+      {
+        "group": 0,
+        "baselinePending": 27,
+        "newPending": 16,
+        "released": 11
+      },
+      {
+        "group": 1,
+        "baselinePending": 54,
+        "newPending": 13,
+        "released": 41
+      },
+      {
+        "group": 2,
+        "baselinePending": 20,
+        "newPending": 11,
+        "released": 9
+      },
+      {
+        "group": 3,
+        "baselinePending": 81,
+        "newPending": 15,
+        "released": 66
+      },
+      {
+        "group": 4,
+        "baselinePending": 81,
+        "newPending": 11,
+        "released": 70
+      },
+      {
+        "group": 5,
+        "baselinePending": 135,
+        "newPending": 19,
+        "released": 116
+      },
+      {
+        "group": 6,
+        "baselinePending": 95,
+        "newPending": 12,
+        "released": 83
+      },
+      {
+        "group": 7,
+        "baselinePending": 111,
+        "newPending": 27,
+        "released": 84
+      },
+      {
+        "group": 8,
+        "baselinePending": 104,
+        "newPending": 22,
+        "released": 82
+      },
+      {
+        "group": 9,
+        "baselinePending": 118,
+        "newPending": 15,
+        "released": 103
+      },
+      {
+        "group": 10,
+        "baselinePending": 114,
+        "newPending": 3,
+        "released": 111
+      },
+      {
+        "group": 11,
+        "baselinePending": 61,
+        "newPending": 2,
+        "released": 59
+      }
+    ],
+    "qualitySupportedImageErrors": 0,
+    "allNonpending": 1466,
+    "allNonpendingErrors": 0,
+    "allNonpendingUnknown": 0
+  },
+  "refitResubstitution": {
+    "qualityAccepted": 1627,
+    "trusted": 1599,
+    "allImageErrors": 0,
+    "trustedImageErrors": 0,
+    "baselinePending": 1001,
+    "newPending": 139,
+    "released": 862,
+    "autoConfirmed": 1490,
+    "autoConfirmErrors": 0,
+    "disagreements": 8,
+    "knownOCRErrors": 9,
+    "knownOCRErrorsStillPending": 9,
+    "folds": [
+      {
+        "group": 0,
+        "baselinePending": 27,
+        "newPending": 15,
+        "released": 12
+      },
+      {
+        "group": 1,
+        "baselinePending": 54,
+        "newPending": 12,
+        "released": 42
+      },
+      {
+        "group": 2,
+        "baselinePending": 20,
+        "newPending": 9,
+        "released": 11
+      },
+      {
+        "group": 3,
+        "baselinePending": 81,
+        "newPending": 13,
+        "released": 68
+      },
+      {
+        "group": 4,
+        "baselinePending": 81,
+        "newPending": 10,
+        "released": 71
+      },
+      {
+        "group": 5,
+        "baselinePending": 135,
+        "newPending": 15,
+        "released": 120
+      },
+      {
+        "group": 6,
+        "baselinePending": 95,
+        "newPending": 9,
+        "released": 86
+      },
+      {
+        "group": 7,
+        "baselinePending": 111,
+        "newPending": 24,
+        "released": 87
+      },
+      {
+        "group": 8,
+        "baselinePending": 104,
+        "newPending": 17,
+        "released": 87
+      },
+      {
+        "group": 9,
+        "baselinePending": 118,
+        "newPending": 10,
+        "released": 108
+      },
+      {
+        "group": 10,
+        "baselinePending": 114,
+        "newPending": 3,
+        "released": 111
+      },
+      {
+        "group": 11,
+        "baselinePending": 61,
+        "newPending": 2,
+        "released": 59
+      }
+    ],
+    "qualitySupportedImageErrors": 0,
+    "allNonpending": 1493,
+    "allNonpendingErrors": 0,
+    "allNonpendingUnknown": 0
+  },
+  "imageClassificationOOF": {
+    "confusion": [
+      [
+        791,
+        0
+      ],
+      [
+        0,
+        841
+      ]
+    ],
+    "folds": [
+      {
+        "group": 0,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 1,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 2,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 3,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 4,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 5,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 6,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 7,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 8,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 9,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 10,
+        "points": 136,
+        "errors": 0
+      },
+      {
+        "group": 11,
+        "points": 136,
+        "errors": 0
+      }
+    ]
+  },
+  "libraries": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "Pillow": "13.0.0"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "release": "Site v18",
+  "modelVersion": "fo-10-2-binary-20261126-v4",
+  "createdAt": "2026-11-26T14:00:57.457466+00:00",
+  "modelTraining": {
+    "sourceArchives": 27,
+    "chartFamilies": 26,
+    "sourcePoints": 3672,
+    "weightedSourcePoints": 3536,
+    "reservedArchives": 2,
+    "reservedPoints": 272,
+    "C": 8,
+    "augmentationViews": 9,
+    "scoreCutoffs": [
+      0.01,
+      0.99
+    ],
+    "qualityPolicyChanged": false
+  },
+  "developmentFamilyHeldOut": {
+    "points": 3672,
+    "qualitySupported": 3664,
+    "supportedImageErrors": 0,
+    "trustedImageErrors": 0,
+    "pending": 300,
+    "automatic": 3372,
+    "automaticBinaryErrors": 0,
+    "knownOCRErrorsHeldForReview": 17,
+    "selectionUse": "Candidate selection; not reserved external evaluation."
+  },
+  "developmentResubstitution": {
+    "points": 3672,
+    "oldV17Pending": 319,
+    "newModelSavedEvidencePending": 287,
+    "newCombinedPending": 246,
+    "automatic": 3426,
+    "automaticBinaryErrors": 0,
+    "additionalOCRReleases": 41,
+    "releasePrintedValues": {
+      "25": 6,
+      "26": 18,
+      "29": 17
+    },
+    "exact18Repairs": 1,
+    "knownOCRErrorsHeldForReview": 17,
+    "additionalCrops": 133,
+    "additionalThresholdCrops": 97,
+    "additionalExact18Crops": 36,
+    "diagnosticControlCrops": 172,
+    "freshDevelopmentReads": 1320,
+    "newlyChangedOriginalCropsVisuallyChecked": 42,
+    "initialContactSheetTranscriptionCorrections": 1,
+    "resubstitutionNotIndependent": true
+  },
+  "reservedForThisChange": {
+    "points": 272,
+    "pairs": [
+      {
+        "pair": 1,
+        "points": 136,
+        "oldV17Pending": 16,
+        "newModelSavedEvidencePending": 13,
+        "newCombinedPending": 10,
+        "automatic": 126,
+        "automaticBinaryErrors": 0,
+        "newlyAutomatic": 7,
+        "newlyPending": 1,
+        "additionalOCRReleases": 3
+      },
+      {
+        "pair": 2,
+        "points": 136,
+        "oldV17Pending": 18,
+        "newModelSavedEvidencePending": 17,
+        "newCombinedPending": 11,
+        "automatic": 125,
+        "automaticBinaryErrors": 0,
+        "newlyAutomatic": 10,
+        "newlyPending": 3,
+        "additionalOCRReleases": 6
+      }
+    ],
+    "oldV17Pending": 34,
+    "newModelSavedEvidencePending": 30,
+    "newCombinedPending": 21,
+    "automatic": 251,
+    "automaticBinaryErrors": 0,
+    "newlyAutomatic": 17,
+    "newlyPending": 4,
+    "netReviewReduction": 13,
+    "netReviewReductionPercent": 38.23529411764706,
+    "additionalOCRReleases": 9,
+    "freshReads": 72,
+    "additionalCrops": 18,
+    "exact18Repairs": 0,
+    "knownRemaining18As13": 1,
+    "newlyAutomaticOriginalCropsVisuallyChecked": 17,
+    "noPostFreezeTuning": true,
+    "limitations": [
+      "Previously reviewed reserved archives, not an untouched external holdout.",
+      "Fixed saved ordinary OCR histories were replayed; ordinary OCR and full camera pipeline were not rerun.",
+      "No missing old29evidence, so existing complete evidence was reused under frozen guards; new stage alone received fresh OCR.",
+      "No tuning or model changes after combined freeze."
+    ]
+  },
+  "verification": {
+    "automatedTests": 281,
+    "passed": 281,
+    "failed": 0,
+    "featureParityValues": 3525120,
+    "featureParityMismatches": 0,
+    "qualityParityMismatches": 0,
+    "standaloneCoefficientBytesReproduced": true,
+    "browserPreview": [
+      "main page",
+      "paired photo dialog open/close",
+      "expanded revised instructions",
+      "PDF generation completed with open/download links"
+    ],
+    "iPhoneHardwareTested": false,
+    "cloudCameraAvailable": false
+  },
+  "combinedFreezeAt": "2026-11-26T13:50:04.204351+00:00",
+  "runtimeSHA256": {
+    "dist/photo-learned-weights.js": "9374077ae909fd316a640d53c1ec31b6cbde40b23bc15f3336373a0e539318ca",
+    "dist/photo-learned-classifier.js": "ac4edf450da423577a478ffe9b2ccd37116fa0fbd33bfb0a13712932885a9c69",
+    "dist/photo-learned-policy.js": "fea602e16cc9d141a4b3103908aacc3aee35732192974582759a54e5af3bd07d",
+    "dist/photo-ocr-engine.js": "f43c7534ab725311b4d1ba9606c3331316fa32020cbacf0724734e55d208f329",
+    "dist/photo-ocr-boundary-verification.js": "ce7cd9d0b19bd224599c718c1b22abd5ddbceeaba48d9140ad5b79d1c0b90835",
+    "dist/photo-ocr-29-view.js": "eea4c3d65b6fcbb6d6cead44eb5846af62e7ca5581275b6163fd3e41bd1308cb",
+    "dist/photo-ocr-29-verification.js": "e3567aa76cdae2dc5e7722d33e8fbb5c6e244b1ac34f7258f0d8708dc4aba74b",
+    "dist/photo-ocr-digit-recovery.js": "ba9f99c2901872a6830d7b0f056b4dc5cd60992d31e0ed26531b8a065bcc0132",
+    "dist/photo-ocr-consensus.js": "40ffdc20ff60ce809c49949a85f20452affdd5f62e75fa39f8ae7fc192b22e3e",
+    "dist/photo-ocr-preprocess.js": "260e082bff4479088e5bf6467a7d2bad229317137a052d5d257d1d835d28fc54",
+    "dist/photo-review-queue.js": "da15ba8bbaab68ceea96b482530f5f6e012662e36e58d6711d6863d6385947e4",
+    "dist/photo-threshold.js": "a7433733806aef0601d6d9dde4a256d9fd2d405de99682c34bbc21cc26b4e828",
+    "dist/photo-sampling.js": "38724c11329de076c4929b56bf1eee921790bca09f3d9a2c1cc62826bc492e52",
+    "dist/photo-grid.js": "dd0f6965a6d7f4bab88f0076ca4fcf296fe705342b4fc44a1ffa8f179132040f"
+  },
+  "ocrProtocolSHA256": "259b1a92fa54f3f030d2f92af4c6e8704772b9f191991b83abd2ad22e571a5ba",
+  "trainerSHA256": "be7664f058243b1228fc0ceb1ca5a88c698bb7bca8a80e17c859207005705fc0",
+  "privacy": "No original crops, patient/chart IDs, source registries or per-point diagnostics are included in published files.",
+  "scope": "Saved original OCR histories replayed; new crop-verification OCR executed. Full original photograph/camera/ordinary OCR pipeline not rerun. Model scores are not calibrated accuracy."
+}

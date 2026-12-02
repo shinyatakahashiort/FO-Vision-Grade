@@ -1,0 +1,640 @@
+{
+  "candidates": {
+    "C1": {
+      "qualityAccepted": 1085,
+      "trusted": 837,
+      "allImageErrors": 0,
+      "trustedImageErrors": 0,
+      "baselinePending": 604,
+      "newPending": 281,
+      "released": 323,
+      "autoConfirmed": 795,
+      "autoConfirmErrors": 0,
+      "disagreements": 2,
+      "knownOCRErrors": 7,
+      "knownOCRErrorsStillPending": 7,
+      "folds": [
+        {
+          "group": 0,
+          "baselinePending": 27,
+          "newPending": 25,
+          "released": 2
+        },
+        {
+          "group": 1,
+          "baselinePending": 54,
+          "newPending": 31,
+          "released": 23
+        },
+        {
+          "group": 2,
+          "baselinePending": 20,
+          "newPending": 20,
+          "released": 0
+        },
+        {
+          "group": 3,
+          "baselinePending": 81,
+          "newPending": 36,
+          "released": 45
+        },
+        {
+          "group": 4,
+          "baselinePending": 81,
+          "newPending": 22,
+          "released": 59
+        },
+        {
+          "group": 5,
+          "baselinePending": 135,
+          "newPending": 54,
+          "released": 81
+        },
+        {
+          "group": 6,
+          "baselinePending": 95,
+          "newPending": 30,
+          "released": 65
+        },
+        {
+          "group": 7,
+          "baselinePending": 111,
+          "newPending": 63,
+          "released": 48
+        }
+      ],
+      "foldImageErrors": [
+        {
+          "group": 0,
+          "errors": 0
+        },
+        {
+          "group": 1,
+          "errors": 0
+        },
+        {
+          "group": 2,
+          "errors": 0
+        },
+        {
+          "group": 3,
+          "errors": 0
+        },
+        {
+          "group": 4,
+          "errors": 0
+        },
+        {
+          "group": 5,
+          "errors": 0
+        },
+        {
+          "group": 6,
+          "errors": 0
+        },
+        {
+          "group": 7,
+          "errors": 0
+        }
+      ],
+      "seconds": 0.6173794269561768
+    },
+    "C2": {
+      "qualityAccepted": 1085,
+      "trusted": 908,
+      "allImageErrors": 1,
+      "trustedImageErrors": 0,
+      "baselinePending": 604,
+      "newPending": 227,
+      "released": 377,
+      "autoConfirmed": 852,
+      "autoConfirmErrors": 0,
+      "disagreements": 3,
+      "knownOCRErrors": 7,
+      "knownOCRErrorsStillPending": 7,
+      "folds": [
+        {
+          "group": 0,
+          "baselinePending": 27,
+          "newPending": 22,
+          "released": 5
+        },
+        {
+          "group": 1,
+          "baselinePending": 54,
+          "newPending": 24,
+          "released": 30
+        },
+        {
+          "group": 2,
+          "baselinePending": 20,
+          "newPending": 19,
+          "released": 1
+        },
+        {
+          "group": 3,
+          "baselinePending": 81,
+          "newPending": 28,
+          "released": 53
+        },
+        {
+          "group": 4,
+          "baselinePending": 81,
+          "newPending": 26,
+          "released": 55
+        },
+        {
+          "group": 5,
+          "baselinePending": 135,
+          "newPending": 43,
+          "released": 92
+        },
+        {
+          "group": 6,
+          "baselinePending": 95,
+          "newPending": 20,
+          "released": 75
+        },
+        {
+          "group": 7,
+          "baselinePending": 111,
+          "newPending": 45,
+          "released": 66
+        }
+      ],
+      "foldImageErrors": [
+        {
+          "group": 0,
+          "errors": 0
+        },
+        {
+          "group": 1,
+          "errors": 0
+        },
+        {
+          "group": 2,
+          "errors": 0
+        },
+        {
+          "group": 3,
+          "errors": 0
+        },
+        {
+          "group": 4,
+          "errors": 1
+        },
+        {
+          "group": 5,
+          "errors": 0
+        },
+        {
+          "group": 6,
+          "errors": 0
+        },
+        {
+          "group": 7,
+          "errors": 0
+        }
+      ],
+      "seconds": 0.5145161151885986
+    },
+    "C4": {
+      "qualityAccepted": 1085,
+      "trusted": 958,
+      "allImageErrors": 1,
+      "trustedImageErrors": 0,
+      "baselinePending": 604,
+      "newPending": 189,
+      "released": 415,
+      "autoConfirmed": 890,
+      "autoConfirmErrors": 0,
+      "disagreements": 4,
+      "knownOCRErrors": 7,
+      "knownOCRErrorsStillPending": 7,
+      "folds": [
+        {
+          "group": 0,
+          "baselinePending": 27,
+          "newPending": 19,
+          "released": 8
+        },
+        {
+          "group": 1,
+          "baselinePending": 54,
+          "newPending": 20,
+          "released": 34
+        },
+        {
+          "group": 2,
+          "baselinePending": 20,
+          "newPending": 14,
+          "released": 6
+        },
+        {
+          "group": 3,
+          "baselinePending": 81,
+          "newPending": 20,
+          "released": 61
+        },
+        {
+          "group": 4,
+          "baselinePending": 81,
+          "newPending": 28,
+          "released": 53
+        },
+        {
+          "group": 5,
+          "baselinePending": 135,
+          "newPending": 34,
+          "released": 101
+        },
+        {
+          "group": 6,
+          "baselinePending": 95,
+          "newPending": 16,
+          "released": 79
+        },
+        {
+          "group": 7,
+          "baselinePending": 111,
+          "newPending": 38,
+          "released": 73
+        }
+      ],
+      "foldImageErrors": [
+        {
+          "group": 0,
+          "errors": 0
+        },
+        {
+          "group": 1,
+          "errors": 0
+        },
+        {
+          "group": 2,
+          "errors": 0
+        },
+        {
+          "group": 3,
+          "errors": 0
+        },
+        {
+          "group": 4,
+          "errors": 1
+        },
+        {
+          "group": 5,
+          "errors": 0
+        },
+        {
+          "group": 6,
+          "errors": 0
+        },
+        {
+          "group": 7,
+          "errors": 0
+        }
+      ],
+      "seconds": 0.2859926223754883
+    },
+    "C1-aug": {
+      "qualityAccepted": 1085,
+      "trusted": 873,
+      "allImageErrors": 0,
+      "trustedImageErrors": 0,
+      "baselinePending": 604,
+      "newPending": 250,
+      "released": 354,
+      "autoConfirmed": 824,
+      "autoConfirmErrors": 0,
+      "disagreements": 2,
+      "knownOCRErrors": 7,
+      "knownOCRErrorsStillPending": 7,
+      "folds": [
+        {
+          "group": 0,
+          "baselinePending": 27,
+          "newPending": 24,
+          "released": 3
+        },
+        {
+          "group": 1,
+          "baselinePending": 54,
+          "newPending": 31,
+          "released": 23
+        },
+        {
+          "group": 2,
+          "baselinePending": 20,
+          "newPending": 20,
+          "released": 0
+        },
+        {
+          "group": 3,
+          "baselinePending": 81,
+          "newPending": 33,
+          "released": 48
+        },
+        {
+          "group": 4,
+          "baselinePending": 81,
+          "newPending": 20,
+          "released": 61
+        },
+        {
+          "group": 5,
+          "baselinePending": 135,
+          "newPending": 46,
+          "released": 89
+        },
+        {
+          "group": 6,
+          "baselinePending": 95,
+          "newPending": 25,
+          "released": 70
+        },
+        {
+          "group": 7,
+          "baselinePending": 111,
+          "newPending": 51,
+          "released": 60
+        }
+      ],
+      "seconds": 2.5810656547546387,
+      "foldImageErrors": [
+        {
+          "group": 0,
+          "errors": 0
+        },
+        {
+          "group": 1,
+          "errors": 0
+        },
+        {
+          "group": 2,
+          "errors": 0
+        },
+        {
+          "group": 3,
+          "errors": 0
+        },
+        {
+          "group": 4,
+          "errors": 0
+        },
+        {
+          "group": 5,
+          "errors": 0
+        },
+        {
+          "group": 6,
+          "errors": 0
+        },
+        {
+          "group": 7,
+          "errors": 0
+        }
+      ],
+      "augmentation": {
+        "variants": 5,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "sampleWeight": 0.2,
+        "location": "normalized features; training fold only"
+      }
+    },
+    "C2-aug": {
+      "qualityAccepted": 1085,
+      "trusted": 940,
+      "allImageErrors": 0,
+      "trustedImageErrors": 0,
+      "baselinePending": 604,
+      "newPending": 203,
+      "released": 401,
+      "autoConfirmed": 878,
+      "autoConfirmErrors": 0,
+      "disagreements": 3,
+      "knownOCRErrors": 7,
+      "knownOCRErrorsStillPending": 7,
+      "folds": [
+        {
+          "group": 0,
+          "baselinePending": 27,
+          "newPending": 21,
+          "released": 6
+        },
+        {
+          "group": 1,
+          "baselinePending": 54,
+          "newPending": 26,
+          "released": 28
+        },
+        {
+          "group": 2,
+          "baselinePending": 20,
+          "newPending": 19,
+          "released": 1
+        },
+        {
+          "group": 3,
+          "baselinePending": 81,
+          "newPending": 25,
+          "released": 56
+        },
+        {
+          "group": 4,
+          "baselinePending": 81,
+          "newPending": 19,
+          "released": 62
+        },
+        {
+          "group": 5,
+          "baselinePending": 135,
+          "newPending": 33,
+          "released": 102
+        },
+        {
+          "group": 6,
+          "baselinePending": 95,
+          "newPending": 18,
+          "released": 77
+        },
+        {
+          "group": 7,
+          "baselinePending": 111,
+          "newPending": 42,
+          "released": 69
+        }
+      ],
+      "seconds": 2.623745918273926,
+      "foldImageErrors": [
+        {
+          "group": 0,
+          "errors": 0
+        },
+        {
+          "group": 1,
+          "errors": 0
+        },
+        {
+          "group": 2,
+          "errors": 0
+        },
+        {
+          "group": 3,
+          "errors": 0
+        },
+        {
+          "group": 4,
+          "errors": 0
+        },
+        {
+          "group": 5,
+          "errors": 0
+        },
+        {
+          "group": 6,
+          "errors": 0
+        },
+        {
+          "group": 7,
+          "errors": 0
+        }
+      ],
+      "augmentation": {
+        "variants": 5,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "sampleWeight": 0.2,
+        "location": "normalized features; training fold only"
+      }
+    },
+    "C4-aug": {
+      "qualityAccepted": 1085,
+      "trusted": 982,
+      "allImageErrors": 0,
+      "trustedImageErrors": 0,
+      "baselinePending": 604,
+      "newPending": 173,
+      "released": 431,
+      "autoConfirmed": 907,
+      "autoConfirmErrors": 0,
+      "disagreements": 3,
+      "knownOCRErrors": 7,
+      "knownOCRErrorsStillPending": 7,
+      "folds": [
+        {
+          "group": 0,
+          "baselinePending": 27,
+          "newPending": 18,
+          "released": 9
+        },
+        {
+          "group": 1,
+          "baselinePending": 54,
+          "newPending": 21,
+          "released": 33
+        },
+        {
+          "group": 2,
+          "baselinePending": 20,
+          "newPending": 14,
+          "released": 6
+        },
+        {
+          "group": 3,
+          "baselinePending": 81,
+          "newPending": 19,
+          "released": 62
+        },
+        {
+          "group": 4,
+          "baselinePending": 81,
+          "newPending": 24,
+          "released": 57
+        },
+        {
+          "group": 5,
+          "baselinePending": 135,
+          "newPending": 25,
+          "released": 110
+        },
+        {
+          "group": 6,
+          "baselinePending": 95,
+          "newPending": 15,
+          "released": 80
+        },
+        {
+          "group": 7,
+          "baselinePending": 111,
+          "newPending": 37,
+          "released": 74
+        }
+      ],
+      "seconds": 1.3234903812408447,
+      "foldImageErrors": [
+        {
+          "group": 0,
+          "errors": 0
+        },
+        {
+          "group": 1,
+          "errors": 0
+        },
+        {
+          "group": 2,
+          "errors": 0
+        },
+        {
+          "group": 3,
+          "errors": 0
+        },
+        {
+          "group": 4,
+          "errors": 0
+        },
+        {
+          "group": 5,
+          "errors": 0
+        },
+        {
+          "group": 6,
+          "errors": 0
+        },
+        {
+          "group": 7,
+          "errors": 0
+        }
+      ],
+      "augmentation": {
+        "variants": 5,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "sampleWeight": 0.2,
+        "location": "normalized features; training fold only"
+      }
+    }
+  },
+  "selected": "C4-aug",
+  "selection_basis": "Original-development image errors0; all known OCR errors remain pending; no trusted/automatic errors in original or prespecified stress checks; low-confidence tilt argmax errors reported separately.",
+  "reserved_evaluation_used": false
+}

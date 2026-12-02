@@ -1,0 +1,212 @@
+{
+  "modelVersion": "fo-10-2-binary-20261126-v4",
+  "type": "logistic-ink-40x24",
+  "width": 40,
+  "height": 24,
+  "thresholdDb": 26,
+  "reliableScore": 0.99,
+  "C": 8,
+  "examples": 3672,
+  "families": 26,
+  "sourceArchives": 27,
+  "effectiveWeightedPoints": 3536,
+  "below": 1720,
+  "above": 1952,
+  "familyWeighting": "Per-capture weights total one within each chart family; each augmentation gets one ninth of the original weight.",
+  "augmentation": {
+    "rotation_degrees": [
+      -1.5,
+      1.5
+    ],
+    "shift_x": [
+      -0.25,
+      0.25
+    ],
+    "shift_y": [
+      -0.25,
+      0.25
+    ],
+    "scale": [
+      0.97,
+      1.03
+    ],
+    "center": "(shape-1)/2 inverse output-to-input",
+    "interpolation": "scipy order1 constant0 prefilterFalse"
+  },
+  "qualityPolicy": "Unchanged original v3 raw crop/ink occupancy guard",
+  "reservedForThisChange": {
+    "sourceArchives": 2,
+    "points": 272,
+    "excludedFromFittingSelectionStress": true,
+    "priorVersionInspectionKnown": true,
+    "candidateEvaluation": "Completed once after combined runtime freeze; no subsequent tuning.",
+    "results": {
+      "points": 272,
+      "pairs": [
+        {
+          "pair": 1,
+          "points": 136,
+          "oldV17Pending": 16,
+          "newModelSavedEvidencePending": 13,
+          "newCombinedPending": 10,
+          "automatic": 126,
+          "automaticBinaryErrors": 0,
+          "newlyAutomatic": 7,
+          "newlyPending": 1,
+          "additionalOCRReleases": 3
+        },
+        {
+          "pair": 2,
+          "points": 136,
+          "oldV17Pending": 18,
+          "newModelSavedEvidencePending": 17,
+          "newCombinedPending": 11,
+          "automatic": 125,
+          "automaticBinaryErrors": 0,
+          "newlyAutomatic": 10,
+          "newlyPending": 3,
+          "additionalOCRReleases": 6
+        }
+      ],
+      "oldV17Pending": 34,
+      "newModelSavedEvidencePending": 30,
+      "newCombinedPending": 21,
+      "automatic": 251,
+      "automaticBinaryErrors": 0,
+      "newlyAutomatic": 17,
+      "newlyPending": 4,
+      "netReviewReduction": 13,
+      "netReviewReductionPercent": 38.23529411764706,
+      "additionalOCRReleases": 9,
+      "freshReads": 72,
+      "additionalCrops": 18,
+      "exact18Repairs": 0,
+      "knownRemaining18As13": 1,
+      "newlyAutomaticOriginalCropsVisuallyChecked": 17,
+      "noPostFreezeTuning": true,
+      "limitations": [
+        "Previously reviewed reserved archives, not an untouched external holdout.",
+        "Fixed saved ordinary OCR histories were replayed; ordinary OCR and full camera pipeline were not rerun.",
+        "No missing old29evidence, so existing complete evidence was reused under frozen guards; new stage alone received fresh OCR.",
+        "No tuning or model changes after combined freeze."
+      ]
+    }
+  },
+  "weights_sha256": "9374077ae909fd316a640d53c1ec31b6cbde40b23bc15f3336373a0e539318ca",
+  "pairedDevelopmentOOF": {
+    "C8": {
+      "points": 3672,
+      "weightedPoints": 3536.0,
+      "qualitySupported": 3664,
+      "rawImageErrors": 1,
+      "qualitySupportedImageErrors": 0,
+      "trusted": 3595,
+      "trustedImageErrors": 0,
+      "pending": 300,
+      "weightedPending": 287.0,
+      "allNonpending": 3372,
+      "allNonpendingErrors": 0,
+      "emittedOCRErrors": 17,
+      "emittedOCRErrorsPending": 17
+    },
+    "C16": {
+      "points": 3672,
+      "weightedPoints": 3536.0,
+      "qualitySupported": 3664,
+      "rawImageErrors": 1,
+      "qualitySupportedImageErrors": 0,
+      "trusted": 3614,
+      "trustedImageErrors": 0,
+      "pending": 285,
+      "weightedPending": 271.0,
+      "allNonpending": 3387,
+      "allNonpendingErrors": 0,
+      "emittedOCRErrors": 17,
+      "emittedOCRErrorsPending": 17
+    }
+  },
+  "selectedModelStress": [
+    {
+      "candidate": "C8",
+      "condition": "rotate-minus2",
+      "points": 3672,
+      "qualitySupported": 3664,
+      "rawImageErrors": 3,
+      "qualitySupportedImageErrors": 2,
+      "trusted": 3516,
+      "trustedImageErrors": 0,
+      "pending": 336,
+      "weightedPending": 323.5,
+      "allNonpending": 3336,
+      "allNonpendingErrors": 0,
+      "knownOCRErrors": 17,
+      "knownOCRErrorsStillPending": 17,
+      "verifiedAccepted": 8
+    },
+    {
+      "candidate": "C8",
+      "condition": "rotate-plus2",
+      "points": 3672,
+      "qualitySupported": 3664,
+      "rawImageErrors": 4,
+      "qualitySupportedImageErrors": 3,
+      "trusted": 3571,
+      "trustedImageErrors": 0,
+      "pending": 327,
+      "weightedPending": 313.5,
+      "allNonpending": 3345,
+      "allNonpendingErrors": 0,
+      "knownOCRErrors": 17,
+      "knownOCRErrorsStillPending": 17,
+      "verifiedAccepted": 9
+    },
+    {
+      "candidate": "C8",
+      "condition": "blur-0.6",
+      "points": 3672,
+      "qualitySupported": 3664,
+      "rawImageErrors": 1,
+      "qualitySupportedImageErrors": 0,
+      "trusted": 3595,
+      "trustedImageErrors": 0,
+      "pending": 299,
+      "weightedPending": 286.5,
+      "allNonpending": 3373,
+      "allNonpendingErrors": 0,
+      "knownOCRErrors": 17,
+      "knownOCRErrorsStillPending": 17,
+      "verifiedAccepted": 9
+    },
+    {
+      "candidate": "C8",
+      "condition": "brightness-0.85",
+      "points": 3672,
+      "qualitySupported": 1027,
+      "rawImageErrors": 1311,
+      "qualitySupportedImageErrors": 0,
+      "trusted": 1011,
+      "trustedImageErrors": 0,
+      "pending": 1682,
+      "weightedPending": 1650.5,
+      "allNonpending": 1990,
+      "allNonpendingErrors": 0,
+      "knownOCRErrors": 17,
+      "knownOCRErrorsStillPending": 17,
+      "verifiedAccepted": 6
+    }
+  ],
+  "rejectedCandidate": "C16: one trusted image error in predeclared -2 degree development stress; all-nonpending errors remained zero.",
+  "refitCaveat": "Development resubstitution; not independent accuracy.",
+  "fixedV3BaselineCaveat": "Mixed original-training/new-source diagnostic; not an OOF comparator.",
+  "featureParity": {
+    "entries": 3525120,
+    "mismatches": 0,
+    "qualityMismatches": 0
+  },
+  "scoreParity": {
+    "oofMaxScoreDelta": 1.1102230246251565e-15,
+    "refitMaxScoreDelta": 6.245004513516506e-16,
+    "classMismatches": 0,
+    "trustMismatches": 0
+  }
+}

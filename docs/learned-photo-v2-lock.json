@@ -1,0 +1,33 @@
+{
+  "locked_at_utc": "2026-11-26T08:31:53.987508+00:00",
+  "configuration": {
+    "modelVersion": "fo-10-2-binary-20261126-v2",
+    "C": 4.0,
+    "augmentation": {
+      "variants": 5,
+      "rotationDegrees": [
+        -1.5,
+        1.5
+      ],
+      "shiftPixelsX": [
+        -0.25,
+        0.25
+      ],
+      "sampleWeight": 0.2,
+      "location": "normalized features; training fold only"
+    },
+    "scoreCutoff": 0.99,
+    "preprocess_sha256": "f5b0c40f5a800865c7dd8d7475ee9bfefef247a773cf1f79c7a08b5c8cb3712d",
+    "quality_sha256": "46b4beecb00576a0a4d225d15d09a96161bfa0dea828aa9068db223f73c36d11",
+    "points": 1088,
+    "groups": 8,
+    "below": 619,
+    "above": 469
+  },
+  "configuration_sha256": "b178c5b32ab9325301f8684d9748eaf4b0a5d899684c03587fc56526ecdcc169",
+  "weights_sha256": "87fae4f945596c14e2815f9ff7a89ac478102d4da4e437e59736a509dab6cba1",
+  "trainer_sha256": "c3c4b4f31aed04e062dc1cebaa92b947ff5203ea2907be97aebcec11167ff0dc",
+  "selection_basis": "Original 8-group development LOGO: 0 image errors / 0 wrong auto confirmations. All four prespecified development perturbations: 0 trusted image errors / 0 wrong auto confirmations. Low-score tilt argmax errors 2 and 1 remain withheld. Selected before reserved evaluation is run.",
+  "reserved_evaluation_used_for_fitting_or_selection": false,
+  "do_not_refit_with_reserved_evaluation": true
+}

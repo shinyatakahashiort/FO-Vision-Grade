@@ -1,0 +1,80 @@
+{
+  "modelVersion": "fo-10-2-binary-20261126-v3",
+  "samples": 1632,
+  "maxFeatureDelta": 0,
+  "maxScoreDelta": 2.220446049250313e-16,
+  "featureMismatches": 0,
+  "scoreMismatches": 0,
+  "qualityMismatches": 0,
+  "qualityAccepted": 1627,
+  "supportedImageErrors": 0,
+  "syntheticRejects": [
+    {
+      "name": "blank",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v3",
+        "reason": "empty"
+      }
+    },
+    {
+      "name": "gray",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v3",
+        "reason": "empty"
+      }
+    },
+    {
+      "name": "black",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v3",
+        "reason": "unsupported-crop"
+      }
+    },
+    {
+      "name": "transparent",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v3",
+        "reason": "unsupported-pixels"
+      }
+    },
+    {
+      "name": "wrong-size",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v3",
+        "reason": "unsupported-size"
+      }
+    },
+    {
+      "name": "missing",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v3",
+        "reason": "unsupported-size"
+      }
+    }
+  ],
+  "seconds": 13.324202716
+}

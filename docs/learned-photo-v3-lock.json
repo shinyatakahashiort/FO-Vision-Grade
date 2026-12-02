@@ -1,0 +1,51 @@
+{
+  "locked_at_utc": "2026-11-26T09:20:29.451911+00:00",
+  "configuration": {
+    "C": 8.0,
+    "maxIter": 1000,
+    "views": 9,
+    "rotationDegrees": [
+      -1.5,
+      1.5
+    ],
+    "shiftPixelsX": [
+      -0.25,
+      0.25
+    ],
+    "shiftPixelsY": [
+      -0.25,
+      0.25
+    ],
+    "scaleFactors": [
+      0.97,
+      1.03
+    ],
+    "sampleWeight": 0.1111111111111111,
+    "featureInterpolation": "scipy order1 constant0 prefilterFalse",
+    "scaleCenter": "(shape-1)/2; output-to-input affine inverse",
+    "scoreCutoff": 0.99,
+    "qualityPolicy": "unchanged-v2",
+    "modelVersion": "fo-10-2-binary-20261126-v3"
+  },
+  "weights_sha256": "c0d473c1c023cffd6858a3fc70e7e96007bd19d90600851c82b2c37a9b64c3a7",
+  "runtime_sha256": "a5665104b0feceffe3bac2b04fe986440993211a68a27f615c931a1b2e5b7d79",
+  "trainer_sha256": "680c36ab2cacd8dc9704fb85d9e9c7fdc0910b03a2b7a8ceff569c97669493b7",
+  "development_comparison_sha256": "651d32917878a8d0d9d2fca7e6e740a63ecd8328d1d91fe9e365c6ad08bcba2a",
+  "development_stress_sha256": "6c9087b18ecef33d6c416c488998a3e8a1e3894fda95e4cb618e6fe8b5a19a71",
+  "policy_sha256": "fea602e16cc9d141a4b3103908aacc3aee35732192974582759a54e5af3bd07d",
+  "training_points": 1632,
+  "training_groups": 12,
+  "reserved_evaluation_points": 136,
+  "reserved_evaluation_used_for_fitting_or_selection": false,
+  "reserved_case_previously_examined_under_v1_v2": true,
+  "selection": "Six predefined settings on12developmentgroups; all6hadzero original-image errors and all-nonpending errors. Select lowest OOFpending among candidates with zero trusted/nonpending errors, all9knownOCRerrors retained, and percondition supported-error noninferiority to C4aug5 on fixed development stress conditions. No reserved result used.",
+  "release_gates": {
+    "reservedMaxPending": 37,
+    "reservedAllNonpendingErrors": 0,
+    "reservedTrustedImageErrors": 0,
+    "reservedKnownOCRErrorsMustRemainPending": true,
+    "pythonJavascriptFeatureQualityAndScoreParity": true,
+    "existingRegressionSuitePass": true
+  },
+  "fixed_after_reserved_evaluation": true
+}

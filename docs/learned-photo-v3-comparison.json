@@ -1,0 +1,254 @@
+{
+  "dataset": {
+    "points": 1632,
+    "groups": 12,
+    "charts": 24,
+    "below": 791,
+    "above": 841,
+    "quality": 1627
+  },
+  "selection": "Development-only predeclared six-setting comparison; original input crops, patient/chart identifiers and per-point predictions excluded.",
+  "selected": "C8-aug9",
+  "results": {
+    "C2-aug5": {
+      "configuration": {
+        "C": 2.0,
+        "maxIter": 1000,
+        "views": 5,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "shiftPixelsY": [],
+        "scaleFactors": [],
+        "sampleWeight": 0.2,
+        "featureInterpolation": "scipy order1 constant0 prefilterFalse",
+        "scaleCenter": "(shape-1)/2; output-to-input affine inverse",
+        "scoreCutoff": 0.99,
+        "qualityPolicy": "unchanged-v2"
+      },
+      "developmentOOF": {
+        "qualityAccepted": 1627,
+        "trusted": 1460,
+        "allImageErrors": 0,
+        "qualitySupportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 1001,
+        "newPending": 242,
+        "released": 759,
+        "autoConfirmed": 1377,
+        "allNonpending": 1390,
+        "allNonpendingErrors": 0,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C4-aug5": {
+      "configuration": {
+        "C": 4.0,
+        "maxIter": 1000,
+        "views": 5,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "shiftPixelsY": [],
+        "scaleFactors": [],
+        "sampleWeight": 0.2,
+        "featureInterpolation": "scipy order1 constant0 prefilterFalse",
+        "scaleCenter": "(shape-1)/2; output-to-input affine inverse",
+        "scoreCutoff": 0.99,
+        "qualityPolicy": "unchanged-v2"
+      },
+      "developmentOOF": {
+        "qualityAccepted": 1627,
+        "trusted": 1510,
+        "allImageErrors": 0,
+        "qualitySupportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 1001,
+        "newPending": 203,
+        "released": 798,
+        "autoConfirmed": 1419,
+        "allNonpending": 1429,
+        "allNonpendingErrors": 0,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C8-aug5": {
+      "configuration": {
+        "C": 8.0,
+        "maxIter": 1000,
+        "views": 5,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "shiftPixelsY": [],
+        "scaleFactors": [],
+        "sampleWeight": 0.2,
+        "featureInterpolation": "scipy order1 constant0 prefilterFalse",
+        "scaleCenter": "(shape-1)/2; output-to-input affine inverse",
+        "scoreCutoff": 0.99,
+        "qualityPolicy": "unchanged-v2"
+      },
+      "developmentOOF": {
+        "qualityAccepted": 1627,
+        "trusted": 1558,
+        "allImageErrors": 0,
+        "qualitySupportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 1001,
+        "newPending": 168,
+        "released": 833,
+        "autoConfirmed": 1458,
+        "allNonpending": 1464,
+        "allNonpendingErrors": 0,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C2-aug9": {
+      "configuration": {
+        "C": 2.0,
+        "maxIter": 1000,
+        "views": 9,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "shiftPixelsY": [
+          -0.25,
+          0.25
+        ],
+        "scaleFactors": [
+          0.97,
+          1.03
+        ],
+        "sampleWeight": 0.1111111111111111,
+        "featureInterpolation": "scipy order1 constant0 prefilterFalse",
+        "scaleCenter": "(shape-1)/2; output-to-input affine inverse",
+        "scoreCutoff": 0.99,
+        "qualityPolicy": "unchanged-v2"
+      },
+      "developmentOOF": {
+        "qualityAccepted": 1627,
+        "trusted": 1459,
+        "allImageErrors": 0,
+        "qualitySupportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 1001,
+        "newPending": 241,
+        "released": 760,
+        "autoConfirmed": 1379,
+        "allNonpending": 1391,
+        "allNonpendingErrors": 0,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C4-aug9": {
+      "configuration": {
+        "C": 4.0,
+        "maxIter": 1000,
+        "views": 9,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "shiftPixelsY": [
+          -0.25,
+          0.25
+        ],
+        "scaleFactors": [
+          0.97,
+          1.03
+        ],
+        "sampleWeight": 0.1111111111111111,
+        "featureInterpolation": "scipy order1 constant0 prefilterFalse",
+        "scaleCenter": "(shape-1)/2; output-to-input affine inverse",
+        "scoreCutoff": 0.99,
+        "qualityPolicy": "unchanged-v2"
+      },
+      "developmentOOF": {
+        "qualityAccepted": 1627,
+        "trusted": 1515,
+        "allImageErrors": 0,
+        "qualitySupportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 1001,
+        "newPending": 200,
+        "released": 801,
+        "autoConfirmed": 1422,
+        "allNonpending": 1432,
+        "allNonpendingErrors": 0,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    },
+    "C8-aug9": {
+      "configuration": {
+        "C": 8.0,
+        "maxIter": 1000,
+        "views": 9,
+        "rotationDegrees": [
+          -1.5,
+          1.5
+        ],
+        "shiftPixelsX": [
+          -0.25,
+          0.25
+        ],
+        "shiftPixelsY": [
+          -0.25,
+          0.25
+        ],
+        "scaleFactors": [
+          0.97,
+          1.03
+        ],
+        "sampleWeight": 0.1111111111111111,
+        "featureInterpolation": "scipy order1 constant0 prefilterFalse",
+        "scaleCenter": "(shape-1)/2; output-to-input affine inverse",
+        "scoreCutoff": 0.99,
+        "qualityPolicy": "unchanged-v2"
+      },
+      "developmentOOF": {
+        "qualityAccepted": 1627,
+        "trusted": 1564,
+        "allImageErrors": 0,
+        "qualitySupportedImageErrors": 0,
+        "trustedImageErrors": 0,
+        "baselinePending": 1001,
+        "newPending": 166,
+        "released": 835,
+        "autoConfirmed": 1461,
+        "allNonpending": 1466,
+        "allNonpendingErrors": 0,
+        "knownOCRErrors": 9,
+        "knownOCRErrorsStillPending": 9
+      }
+    }
+  }
+}

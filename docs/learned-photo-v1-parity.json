@@ -1,0 +1,67 @@
+{
+  "samples": 816,
+  "maxFeatureDelta": 0,
+  "maxScoreDelta": 8.951173136040325e-16,
+  "featureMismatch": 0,
+  "scoreMismatch": 0,
+  "qualityAccepted": 813,
+  "labelErrors": 0,
+  "seconds": 6.946854174,
+  "syntheticRejects": [
+    {
+      "name": "blank",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v1",
+        "reason": "empty"
+      }
+    },
+    {
+      "name": "gray",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v1",
+        "reason": "empty"
+      }
+    },
+    {
+      "name": "black",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v1",
+        "reason": "unsupported-crop"
+      }
+    },
+    {
+      "name": "wrong-size",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v1",
+        "reason": "unsupported-size"
+      }
+    },
+    {
+      "name": "missing",
+      "result": {
+        "label": null,
+        "scoreAbove": null,
+        "reliable": false,
+        "quality": false,
+        "modelVersion": "fo-10-2-binary-20261126-v1",
+        "reason": "unsupported-size"
+      }
+    }
+  ]
+}

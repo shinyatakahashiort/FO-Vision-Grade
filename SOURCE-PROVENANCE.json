@@ -1,0 +1,13 @@
+{
+  "application": "FO 視覚障害 等級チェック",
+  "online_version": 31,
+  "source_commit": "8f15e309d1f4082f9c340b7181c07949ccf80084",
+  "migration_date": "2026-12-02",
+  "runtime_directory": "dist",
+  "runtime_changes": "none",
+  "export_notes": [
+    "Source and bundled OCR assets exported from the currently published online version.",
+    "Hosting-provider project configuration and Git credentials are excluded.",
+    "Windows offline v1.0.2 remains a separate GitHub Release."
+  ]
+}
